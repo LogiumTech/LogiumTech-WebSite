@@ -1,0 +1,94 @@
+/* Keelcode Tech: tokens de tema para Tailwind CSS v4 (app/globals.css)
+   Use junto com next-themes (attribute="class", defaultTheme="system", enableSystem). */
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #FFFFFF;
+  --surf: #F6F7F9;
+  --band: #0B2545;
+  --heading: #0B2545;
+  --strong: #0B2545;
+  --ink: #0F172A;
+  --ink2: #334155;
+  --mut: #475569;
+  --line: #E2E8F0;
+  --line2: #CBD5E1;
+  --tint: #E8F0FC;
+  --ph: #E8EDF4;
+  --chip: #EEF2F7;
+  --acct: #1D5DB8;
+  --ok: #15803D;
+  --warn: #B45309;
+  --shadow: rgba(11, 37, 69, 0.12);
+  --focus: #1E6FD9;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #08162B;
+  --surf: #0D1E38;
+  --band: #0F2A4F;
+  --heading: #F1F5F9;
+  --strong: #CBD5E1;
+  --ink: #E2E8F0;
+  --ink2: #CBD5E1;
+  --mut: #A3B1C6;
+  --line: #1E3354;
+  --line2: #334A6E;
+  --tint: #12305A;
+  --ph: #12305A;
+  --chip: #12305A;
+  --acct: #6AA8FF;
+  --ok: #86EFAC;
+  --warn: #FCD34D;
+  --shadow: rgba(0, 0, 0, 0.45);
+  --focus: #6AA8FF;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surf: var(--surf);
+  --color-band: var(--band);
+  --color-heading: var(--heading);
+  --color-strong: var(--strong);
+  --color-ink: var(--ink);
+  --color-ink2: var(--ink2);
+  --color-mut: var(--mut);
+  --color-line: var(--line);
+  --color-line2: var(--line2);
+  --color-tint: var(--tint);
+  --color-ph: var(--ph);
+  --color-chip: var(--chip);
+  --color-acct: var(--acct);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-primary: #1E6FD9;
+  --color-primary-hover: #185DB8;
+  --color-primary-light: #6AA8FF;
+  --color-footer: #071A33;
+
+  /* fontes vindas de next/font (variáveis definidas no layout) */
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+
+  --radius-chip: 6px;
+  --radius-control: 10px;
+  --radius-card: 14px;
+  --breakpoint-lg: 1024px;
+}
+
+html { background: var(--bg); color: var(--ink); }
+body { font-family: var(--font-sans); }
+
+:where(a, button, summary, input, select, textarea):focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+summary { list-style: none; cursor: pointer; }
+summary::-webkit-details-marker { display: none; }
+details[open] .faq-plus { transform: rotate(45deg); }
