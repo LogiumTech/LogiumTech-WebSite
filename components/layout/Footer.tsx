@@ -9,7 +9,7 @@ import { FooterLocaleLinks } from "./LocaleSwitch";
 
 const linkClass =
   "flex min-h-11 items-center text-[15px] text-on-dark no-underline [overflow-wrap:anywhere] hover:text-white";
-const titleClass = "m-0 mb-1.5 text-[13px] font-semibold uppercase tracking-[0.06em] text-on-dark-mut";
+const titleClass = "m-0 text-[13px] font-semibold uppercase tracking-[0.06em] text-on-dark-mut";
 
 export async function Footer() {
   const t = await getT("common");
@@ -27,7 +27,7 @@ export async function Footer() {
       <div className="mx-auto flex max-w-[1200px] flex-col gap-12 px-5 py-16 lg:px-6 lg:py-[104px]">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,2fr)_repeat(3,minmax(0,1fr))]">
           <div className="flex max-w-[340px] flex-col gap-4">
-            <Link href="/" aria-label={t("logoLabel")} className="flex items-center gap-2.5 self-start no-underline">
+            <Link href="/" aria-label={t("logoLabel")} className="relative flex items-center gap-2.5 self-start no-underline after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']">
               <LogoMark size={28} onDark />
               <span className="font-display text-[19px] font-bold text-white">Keelcode Tech</span>
             </Link>

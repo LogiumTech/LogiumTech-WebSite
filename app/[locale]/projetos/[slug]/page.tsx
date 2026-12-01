@@ -68,7 +68,7 @@ export default async function CasePage({ params }: Props) {
       />
 
       <Section divider={false} label={t("overviewLabel")} innerClassName="gap-8">
-        <ImagePlaceholder label={t("image")} className="h-[460px]" />
+        <ImagePlaceholder label={t("image")} className="h-[462px]" />
         <dl className="m-0 grid grid-cols-1 gap-x-8 lg:grid-cols-4">
           {facts.map((f) => (
             <div key={f.label} className="flex flex-col gap-1.5 border-t border-line py-5">

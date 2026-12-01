@@ -31,10 +31,10 @@ export async function ProjectRows({ homeOnly = false }: { homeOnly?: boolean }) 
                 height={p.image.height}
                 alt={t(`${p.key}.image`)}
                 sizes="(min-width: 1024px) 460px, 100vw"
-                className="h-[260px] w-full rounded-[14px] border border-line object-cover"
+                className="h-[262px] w-full rounded-[14px] border border-line object-cover"
               />
             ) : (
-              <ImagePlaceholder label={t(`${p.key}.image`)} className="h-[260px]" />
+              <ImagePlaceholder label={t(`${p.key}.image`)} className="h-[262px]" />
             )}
             <div className="flex max-w-[600px] flex-col gap-3">
               <span className="font-mono text-xs font-medium text-acct">{t(`${p.key}.tag`)}</span>

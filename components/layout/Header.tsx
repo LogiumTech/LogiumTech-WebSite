@@ -4,7 +4,6 @@ import { useTranslations } from "next-intl";
 import { Logo } from "@/components/brand/Logo";
 import { Link, usePathname } from "@/i18n/navigation";
 import type { AppPathname } from "@/i18n/routing";
-import { cn } from "@/lib/cn";
 import { LocaleSwitch } from "./LocaleSwitch";
 import { MobileMenu } from "./MobileMenu";
 import { ServicesDropdown } from "./ServicesDropdown";
@@ -15,15 +14,11 @@ export function Header() {
   const pathname = usePathname();
 
   const navLink = (href: AppPathname, label: string) => {
-    const active = pathname === href || pathname.startsWith(`${href}/`);
     return (
       <Link
         href={href}
         aria-current={pathname === href ? "page" : undefined}
-        className={cn(
-          "flex min-h-11 items-center no-underline hover:text-heading",
-          active ? "text-heading" : "text-ink2",
-        )}
+        className="flex min-h-11 items-center text-ink2 no-underline hover:text-heading"
       >
         {label}
       </Link>

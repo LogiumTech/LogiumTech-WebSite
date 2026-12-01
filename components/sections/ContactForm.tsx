@@ -93,14 +93,14 @@ export function ContactForm() {
           {projectTypes.map((type) => (
             <label
               key={type}
-              className="flex min-h-11 cursor-pointer items-start gap-3 rounded-[10px] border border-line2 p-4 has-[:checked]:border-acct has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-[var(--focus)]"
+              className="flex min-h-11 cursor-pointer items-start gap-3 rounded-[10px] border border-line2 p-4 has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-[var(--focus)]"
             >
               <input
                 type="radio"
                 name="type"
                 value={type}
                 defaultChecked={type === "landing-page"}
-                className="mt-[3px] size-[18px] shrink-0 accent-primary focus-visible:outline-none"
+                className="ml-[5px] mr-[3px] mt-[3px] size-[18px] shrink-0 accent-primary focus-visible:outline-none"
               />
               <span className="flex flex-col gap-1">
                 <span className="text-[15px] font-semibold text-heading">{t(`type.options.${type}.title`)}</span>

@@ -18,7 +18,7 @@ export function Breadcrumb({ items, label }: { items: Crumb[]; label: string }) 
             ) : null}
             <li className="flex">
               {item.href ? (
-                <Link href={item.href} className="text-mut no-underline hover:text-heading">
+                <Link href={item.href} className="relative text-mut no-underline after:absolute after:-inset-y-[14px] after:inset-x-0 after:content-[''] hover:text-heading">
                   {item.label}
                 </Link>
               ) : (

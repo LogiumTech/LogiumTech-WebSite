@@ -88,6 +88,14 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 
+  /* As classes de tamanho de texto não impõem altura de linha (o design usa "normal"). */
+  --text-xs--line-height: normal;
+  --text-sm--line-height: normal;
+  --text-base--line-height: normal;
+  --text-lg--line-height: normal;
+  --text-xl--line-height: normal;
+  --text-2xl--line-height: normal;
+
   --radius-chip: 6px;
   --radius-control: 10px;
   --radius-card: 14px;
@@ -107,6 +115,8 @@ html {
 
 body {
   font-family: var(--font-sans);
+  /* O design usa a altura de linha "normal" onde não define outra. */
+  line-height: normal;
   margin: 0;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;

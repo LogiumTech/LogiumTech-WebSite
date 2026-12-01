@@ -42,7 +42,7 @@ export function LocaleSwitch({ className }: { className?: string }) {
             lang={l === "pt" ? "pt-BR" : "en"}
             hrefLang={l === "pt" ? "pt-BR" : "en"}
             aria-label={l === "pt" ? t("ptFull") : t("enFull")}
-            className="relative rounded-full px-3 py-1.5 leading-none text-mut no-underline after:absolute after:-inset-y-[7px] after:inset-x-0 after:content-[''] hover:text-heading"
+            className="relative rounded-full px-3 py-1.5 leading-none text-mut no-underline after:absolute after:-inset-y-[10px] after:inset-x-0 after:content-[''] hover:text-heading"
           >
             {t(l)}
           </Link>
@@ -69,7 +69,7 @@ export function FooterLocaleLinks() {
             lang={l === "pt" ? "pt-BR" : "en"}
             hrefLang={l === "pt" ? "pt-BR" : "en"}
             aria-current={l === locale ? "true" : undefined}
-            className="relative text-on-dark-mut no-underline after:absolute after:-inset-y-3 after:inset-x-0 after:content-[''] hover:text-white"
+            className="relative text-on-dark-mut no-underline after:absolute after:-inset-y-[14px] after:inset-x-0 after:content-[''] hover:text-white"
           >
             {l === "pt" ? t("locale.ptFull") : t("locale.enFull")}
           </Link>

@@ -1,586 +1,586 @@
 {
   "common": {
-    "skip": "Pular para o conteúdo",
-    "logoLabel": "Keelcode Tech, página inicial",
+    "skip": "Skip to content",
+    "logoLabel": "Keelcode Tech, home page",
     "nav": {
-      "label": "Principal",
-      "services": "Serviços",
-      "projects": "Projetos",
-      "about": "Sobre",
-      "contact": "Contato",
-      "openMenu": "Abrir menu",
-      "closeMenu": "Fechar menu",
+      "label": "Main",
+      "services": "Services",
+      "projects": "Work",
+      "about": "About",
+      "contact": "Contact",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
       "menu": "Menu"
     },
     "theme": {
-      "toDark": "Usar tema escuro",
-      "toLight": "Usar tema claro"
+      "toDark": "Use dark theme",
+      "toLight": "Use light theme"
     },
     "locale": {
-      "label": "Idioma",
+      "label": "Language",
       "pt": "PT",
       "en": "EN",
       "ptFull": "Português",
       "enFull": "English"
     },
     "cta": {
-      "quote": "Pedir orçamento",
-      "seeProjects": "Ver projetos"
+      "quote": "Get a quote",
+      "seeProjects": "See our work"
     },
     "breadcrumb": {
-      "label": "Você está em",
-      "home": "Início"
+      "label": "You are here",
+      "home": "Home"
     },
-    "learnMore": "Saiba mais",
+    "learnMore": "Learn more",
     "services": {
       "landing-pages": {
         "title": "Landing pages",
-        "text": "Uma página focada em uma ação: vender, captar contatos ou lançar um produto.",
-        "time": "Prazo típico: {lpTime}"
+        "text": "A page focused on one action: selling, capturing leads or launching a product.",
+        "time": "Typical timeline: {lpTime}"
       },
       "sites-institucionais": {
-        "title": "Sites institucionais",
-        "text": "A presença profissional da sua empresa: páginas de serviços, sobre e contato, rápidas e fáceis de achar no Google.",
-        "time": "Prazo típico: {siteTime}"
+        "title": "Business websites",
+        "text": "Your company's professional presence: services, about and contact pages that load fast and are easy to find on Google.",
+        "time": "Typical timeline: {siteTime}"
       },
       "sistemas-sob-medida": {
-        "title": "Sistemas sob medida",
-        "text": "Agenda, estoque, financeiro e clientes num painel só, com login, permissões e banco de dados.",
-        "time": "Prazo definido na proposta"
+        "title": "Custom web systems",
+        "text": "Scheduling, inventory, finance and customers in one dashboard, with login, permissions and a database.",
+        "time": "Timeline set in the proposal"
       }
     },
     "process": [
-      { "title": "Conversa", "text": "Uma chamada de 30 minutos para entender o negócio, o problema e o que precisa existir." },
-      { "title": "Proposta", "text": "Escopo, prazo e valor fechado por escrito em até {prop}, antes de qualquer linha de código." },
-      { "title": "Desenvolvimento", "text": "Entregas semanais numa versão de teste que você abre no navegador e comenta." },
-      { "title": "Entrega e suporte", "text": "Publicação, acesso a tudo, documentação e {adj} de ajustes inclusos." }
+      { "title": "Conversation", "text": "A 30-minute call to understand the business, the problem and what needs to exist." },
+      { "title": "Proposal", "text": "Scope, timeline and fixed price in writing within {prop}, before a single line of code." },
+      { "title": "Development", "text": "Weekly deliveries on a test version (staging link) that you open in your browser and comment on." },
+      { "title": "Launch and support", "text": "Go-live, access to everything, documentation and {adj} of adjustments included." }
     ],
     "projects": {
       "gcp": {
-        "image": "[Print do GAUSS Capacity Planning]",
-        "tag": "Plataforma web · Backend",
+        "image": "[GAUSS Capacity Planning screenshot]",
+        "tag": "Web platform · Backend",
         "title": "GAUSS Capacity Planning",
-        "text": "Plataforma de planejamento de capacidade, com importação de planilhas processada em fila e consulta de previsões.",
-        "link": "Ler o case"
+        "text": "Capacity planning platform with queue-based spreadsheet imports and forecast queries.",
+        "link": "Read the case study"
       },
       "academy": {
-        "image": "[Print da Gauss Academy]",
-        "tag": "Plataforma de cursos",
+        "image": "[Gauss Academy screenshot]",
+        "tag": "Course platform",
         "title": "Gauss Academy",
-        "text": "Cursos online para profissionais de planejamento de call center, com trilhas por nível e certificado de conclusão.",
-        "link": "Ver o site"
+        "text": "Online courses for call center planning professionals, with learning paths by level and a certificate of completion.",
+        "link": "Visit the site"
       },
       "nexus": {
-        "image": "[Print do site da Nexus]",
-        "tag": "Site institucional",
+        "image": "[Nexus website screenshot]",
+        "tag": "Business website",
         "title": "Nexus Advanced Analytics",
-        "text": "Site da empresa de analytics e IA, com plataformas, serviços e contato.",
-        "link": "Ver o site"
+        "text": "Website for the analytics and AI company, with platforms, services and contact.",
+        "link": "Visit the site"
       }
     },
     "mockup": {
-      "caption": "Exemplo: sistema de gestão para barbearia",
-      "panel": "Barbearia · Painel",
-      "menu": ["Agenda", "Clientes", "Serviços", "Financeiro"],
-      "today": "Agenda de hoje",
-      "newBooking": "Novo horário",
+      "caption": "Example: management system for a barbershop",
+      "panel": "Barbershop · Dashboard",
+      "menu": ["Schedule", "Clients", "Services", "Finance"],
+      "today": "Today's schedule",
+      "newBooking": "New booking",
       "rows": [
-        { "time": "09:00", "service": "Corte + barba", "pro": "Profissional A", "status": "Confirmado" },
-        { "time": "10:30", "service": "Corte", "pro": "Profissional B", "status": "Confirmado" },
-        { "time": "11:15", "service": "Barba", "pro": "Profissional A", "status": "Aguardando" },
-        { "time": "14:00", "service": "Corte infantil", "pro": "Profissional C", "status": "Confirmado" }
+        { "time": "09:00", "service": "Haircut + beard", "pro": "Barber A", "status": "Confirmed" },
+        { "time": "10:30", "service": "Haircut", "pro": "Barber B", "status": "Confirmed" },
+        { "time": "11:15", "service": "Beard", "pro": "Barber A", "status": "Pending" },
+        { "time": "14:00", "service": "Kids haircut", "pro": "Barber C", "status": "Confirmed" }
       ],
-      "costs": "Custos do mês",
-      "bars": ["Aluguel", "Produtos", "Comissões"]
+      "costs": "Costs this month",
+      "bars": ["Rent", "Products", "Commissions"]
     },
     "footer": {
-      "tagline": "Sites, landing pages e sistemas sob medida para empresas no Brasil e no exterior.",
-      "services": "Serviços",
-      "company": "Empresa",
-      "talk": "Fale com a gente",
-      "copyright": "© {year} Keelcode Tech · São Paulo, Brasil",
-      "languages": "Idiomas"
+      "tagline": "Websites, landing pages and custom systems for companies in Brazil and abroad.",
+      "services": "Services",
+      "company": "Company",
+      "talk": "Get in touch",
+      "copyright": "© {year} Keelcode Tech · São Paulo, Brazil",
+      "languages": "Languages"
     },
     "notFound": {
-      "title": "Página não encontrada",
-      "back": "Voltar para o início"
+      "title": "Page not found",
+      "back": "Back to the home page"
     }
   },
 
   "home": {
     "hero": {
-      "eyebrow": "Software house · São Paulo",
-      "title": "Software sob medida para empresas que querem crescer com segurança.",
-      "lead": "A Keelcode Tech projeta e desenvolve sites, landing pages e sistemas web com escopo claro, valor fechado e código entregue para você. Atendemos pequenos negócios no Brasil e empresas no exterior.",
-      "secondary": "Conhecer serviços",
-      "note": "Resposta em até {resp}."
+      "eyebrow": "Software studio · São Paulo",
+      "title": "Custom software for companies that want to grow with confidence.",
+      "lead": "Keelcode Tech designs and builds websites, landing pages and web systems with a clear scope, a fixed price and code that's handed over to you. We work with small businesses in Brazil and companies abroad.",
+      "secondary": "Explore services",
+      "note": "Reply within {resp}."
     },
     "services": {
-      "eyebrow": "Serviços",
-      "title": "Três formas de colocar o seu negócio para funcionar online",
-      "text": "Cada projeto começa com escopo, prazo e valor definidos. Escolha o ponto de partida e a gente ajusta ao seu caso."
+      "eyebrow": "Services",
+      "title": "Three ways to get your business working online",
+      "text": "Every project starts with a defined scope, timeline and price. Pick a starting point and we'll tailor it to your case."
     },
     "process": {
-      "eyebrow": "Como trabalhamos",
-      "title": "Um processo previsível, do primeiro contato ao projeto no ar"
+      "eyebrow": "How we work",
+      "title": "A predictable process, from first contact to launch"
     },
     "work": {
-      "eyebrow": "Experiência",
-      "title": "Produtos em produção, usados todos os dias",
-      "text": "Antes da Keelcode, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics.",
-      "all": "Ver todos os projetos"
+      "eyebrow": "Experience",
+      "title": "Products in production, used every day",
+      "text": "Before Keelcode, the founder built these products as a full stack developer at Nexus Advanced Analytics.",
+      "all": "See all work"
     },
     "commitments": {
-      "eyebrow": "Compromissos",
-      "title": "O que você pode esperar da Keelcode",
+      "eyebrow": "Commitments",
+      "title": "What you can expect from Keelcode",
       "items": [
-        { "title": "Valor fechado", "text": "O preço da proposta não muda no meio do projeto, a não ser que você peça algo novo." },
-        { "title": "O código é seu", "text": "Código-fonte, domínio, hospedagem e acessos ficam no seu nome." },
-        { "title": "Você acompanha tudo", "text": "Versão de teste atualizada toda semana e conversa direta com quem programa." },
-        { "title": "Suporte depois da entrega", "text": "Ajustes inclusos por {adj} e manutenção mensal opcional depois disso." }
+        { "title": "Fixed price", "text": "The proposal price doesn't change mid-project, unless you ask for something new." },
+        { "title": "The code is yours", "text": "Source code, domain, hosting and access are all in your name." },
+        { "title": "You follow everything", "text": "A test version (staging link) updated every week and direct contact with the person writing the code." },
+        { "title": "Support after delivery", "text": "Adjustments included for {adj} and optional monthly maintenance after that." }
       ]
     },
     "stack": {
-      "eyebrow": "Tecnologia",
-      "title": "Ferramentas maduras, escolhidas para durar",
-      "text": "Usamos tecnologias consolidadas no mercado, com documentação e comunidade grandes. Assim o seu projeto pode ser mantido por qualquer bom desenvolvedor no futuro."
+      "eyebrow": "Technology",
+      "title": "Mature tools, chosen to last",
+      "text": "We use well-established technologies with extensive documentation and large communities, so any good developer can maintain your project in the future."
     },
     "cta": {
-      "title": "Vamos conversar sobre o seu projeto?",
-      "text": "Conte o que você precisa. Você recebe resposta em até {resp}, com os próximos passos e uma ideia de prazo."
+      "title": "Shall we talk about your project?",
+      "text": "Tell us what you need. You'll get a reply within {resp}, with next steps and a rough timeline."
     }
   },
 
   "servicesPage": {
     "hero": {
-      "eyebrow": "Serviços",
-      "title": "Do primeiro site ao sistema que organiza a sua operação",
-      "lead": "Três tipos de projeto, cada um com escopo, prazo e valor definidos antes de começar. Se você ainda não sabe qual é o seu caso, a primeira conversa serve exatamente para isso.",
-      "secondary": "Comparar serviços"
+      "eyebrow": "Services",
+      "title": "From your first website to the system that runs your operation",
+      "lead": "Three types of project, each with scope, timeline and price defined before we start. If you're not sure which one fits, that's exactly what the first conversation is for.",
+      "secondary": "Compare services"
     },
-    "listLabel": "Lista de serviços",
+    "listLabel": "List of services",
     "compare": {
-      "eyebrow": "Comparativo",
-      "title": "Qual serviço é o seu caso?",
-      "columns": ["Landing page", "Site institucional", "Sistema sob medida"],
+      "eyebrow": "Comparison",
+      "title": "Which service fits your case?",
+      "columns": ["Landing page", "Business website", "Custom web system"],
       "rows": [
-        { "label": "Para quem é", "cells": ["Campanhas, lançamentos e captação de contatos", "Empresas que precisam de presença profissional", "Negócios que controlam tudo em planilha ou WhatsApp"] },
-        { "label": "O que entrega", "cells": ["Uma página focada em conversão", "Site completo com várias páginas", "Sistema web com login, painel e banco de dados"] },
-        { "label": "Prazo típico", "cells": ["{lpTime}", "{siteTime}", "Definido na proposta, com entregas em etapas"] },
-        { "label": "Investimento", "cells": ["Valor fechado na proposta", "Valor fechado na proposta", "Valor fechado por etapa"] }
+        { "label": "Who it's for", "cells": ["Campaigns, launches and lead capture", "Companies that need a professional presence", "Businesses that run everything on spreadsheets or WhatsApp"] },
+        { "label": "What you get", "cells": ["One page focused on conversion", "A complete multi-page website", "A web system with login, dashboard and database"] },
+        { "label": "Typical timeline", "cells": ["{lpTime}", "{siteTime}", "Set in the proposal, delivered in stages"] },
+        { "label": "Investment", "cells": ["Fixed price in the proposal", "Fixed price in the proposal", "Fixed price per stage"] }
       ]
     },
     "process": {
-      "eyebrow": "Processo",
-      "title": "O mesmo cuidado em todo projeto"
+      "eyebrow": "Process",
+      "title": "The same care on every project"
     },
     "cta": {
-      "title": "Não sabe por onde começar?",
-      "text": "Descreva o seu negócio e o que está travando. A gente indica o caminho mais simples, mesmo que seja um projeto menor do que você imaginava."
+      "title": "Not sure where to start?",
+      "text": "Describe your business and what's holding it back. We'll point out the simplest path, even if it's a smaller project than you expected."
     }
   },
 
   "service": {
-    "includedCta": "O que está incluso",
+    "includedCta": "What's included",
     "landing-pages": {
       "hero": {
-        "eyebrow": "Serviço · Landing pages",
-        "title": "Landing pages que transformam visitas em contatos",
-        "lead": "Uma página rápida e focada em uma única ação, pensada para campanhas, lançamentos e captação de clientes. Pronta em poucas semanas e medida desde o primeiro dia."
+        "eyebrow": "Service · Landing pages",
+        "title": "Landing pages that turn visits into leads",
+        "lead": "A fast page focused on a single action, built for campaigns, launches and customer acquisition. Ready in a few weeks and measured from day one."
       },
       "who": {
-        "eyebrow": "Para quem é",
-        "title": "Faz sentido para você se…",
+        "eyebrow": "Who it's for",
+        "title": "It makes sense for you if…",
         "items": [
-          { "title": "Vai anunciar", "text": "Você vai investir em Google Ads ou Meta Ads e precisa de uma página que converta o tráfego." },
-          { "title": "Vai lançar algo", "text": "Um produto, um curso, um evento ou um serviço novo que precisa de uma página própria." },
-          { "title": "Precisa de contatos", "text": "Você quer receber pedidos de orçamento direto no e-mail ou no WhatsApp." }
+          { "title": "You're running ads", "text": "You'll invest in Google Ads or Meta Ads and need a page that converts that traffic." },
+          { "title": "You're launching something", "text": "A product, a course, an event or a new service that needs a page of its own." },
+          { "title": "You need leads", "text": "You want quote requests sent straight to your email or WhatsApp." }
         ]
       },
       "included": {
-        "eyebrow": "O que está incluso",
-        "title": "Tudo o que você recebe",
-        "text": "A proposta detalha cada item. Se algo não fizer sentido para o seu caso, a gente tira e o valor acompanha.",
+        "eyebrow": "What's included",
+        "title": "Everything you get",
+        "text": "The proposal details every item. If something doesn't make sense for your case, we take it out and the price goes down with it.",
         "items": [
-          "Estrutura e textos definidos junto com você",
-          "Design responsivo para celular, tablet e computador",
-          "Formulário ligado ao seu e-mail ou WhatsApp",
-          "SEO básico: títulos, descrições e compartilhamento em redes sociais",
-          "Google Analytics e Meta Pixel configurados",
-          "Carregamento rápido e boas notas no PageSpeed",
-          "Domínio, hospedagem e HTTPS configurados",
-          "Versão em inglês, se você atende clientes de fora"
+          "Structure and copy defined together with you",
+          "Responsive design for phone, tablet and desktop",
+          "Form connected to your email or WhatsApp",
+          "Basic SEO: titles, descriptions and social media sharing",
+          "Google Analytics and Meta Pixel set up",
+          "Fast loading and good PageSpeed scores",
+          "Domain, hosting and HTTPS set up",
+          "English version, if you serve clients abroad"
         ]
       },
       "steps": {
-        "eyebrow": "Como fazemos",
-        "title": "Etapas do projeto",
+        "eyebrow": "How we do it",
+        "title": "Project stages",
         "items": [
-          { "title": "Briefing", "text": "Entendemos a oferta, o público e a ação principal da página." },
-          { "title": "Estrutura e textos", "text": "Montamos as seções e os textos com você, antes do visual." },
-          { "title": "Design e desenvolvimento", "text": "Você acompanha a página ganhando forma numa versão de teste." },
-          { "title": "Publicação e medição", "text": "Página no ar, com analytics configurado e {adj} de ajustes." }
+          { "title": "Briefing", "text": "We understand the offer, the audience and the page's main action." },
+          { "title": "Structure and copy", "text": "We build the sections and the copy with you, before the visuals." },
+          { "title": "Design and development", "text": "You watch the page take shape on a test version (staging link)." },
+          { "title": "Launch and tracking", "text": "Page live, with analytics set up and {adj} of adjustments." }
         ]
       },
       "pricing": {
-        "eyebrow": "Prazo e investimento",
-        "title": "Sem surpresa no meio do caminho",
+        "eyebrow": "Timeline and investment",
+        "title": "No surprises along the way",
         "cards": [
-          { "label": "Prazo típico", "value": "{lpTime}" },
-          { "label": "Investimento", "value": "Valor fechado na proposta" },
-          { "label": "Depois da entrega", "value": "{adj} de ajustes inclusos" }
+          { "label": "Typical timeline", "value": "{lpTime}" },
+          { "label": "Investment", "value": "Fixed price in the proposal" },
+          { "label": "After delivery", "value": "{adj} of adjustments included" }
         ],
-        "tech": "Tecnologias mais usadas neste serviço"
+        "tech": "Technologies most used for this service"
       },
       "faq": {
-        "eyebrow": "Perguntas frequentes",
-        "title": "Dúvidas sobre landing pages",
+        "eyebrow": "Frequently asked questions",
+        "title": "Questions about landing pages",
         "items": [
-          { "q": "Eu mesmo consigo editar os textos depois?", "a": "Sim, se você quiser. Podemos incluir um painel simples para editar textos e imagens sem mexer no código." },
-          { "q": "Vocês escrevem os textos?", "a": "Montamos a estrutura e os textos junto com você. Você conhece o seu cliente; a gente organiza a mensagem para a página converter." },
-          { "q": "Funciona com anúncios?", "a": "Sim. A página é entregue com Google Analytics e Meta Pixel configurados, prontos para as suas campanhas." }
+          { "q": "Can I edit the copy myself later?", "a": "Yes, if you want to. We can include a simple panel to edit text and images without touching the code." },
+          { "q": "Do you write the copy?", "a": "We build the structure and the copy together with you. You know your customer; we organize the message so the page converts." },
+          { "q": "Does it work with ads?", "a": "Yes. The page is delivered with Google Analytics and Meta Pixel set up, ready for your campaigns." }
         ]
       },
       "cta": {
-        "title": "Pronto para lançar a sua landing page?",
-        "text": "Conte o que você precisa. Você recebe resposta em até {resp}, com os próximos passos e uma estimativa inicial."
+        "title": "Ready to launch your landing page?",
+        "text": "Tell us what you need. You'll get a reply within {resp}, with next steps and an initial estimate."
       }
     },
     "sites-institucionais": {
       "hero": {
-        "eyebrow": "Serviço · Sites institucionais",
-        "title": "Um site à altura da empresa que você construiu",
-        "lead": "Páginas de empresa, serviços, sobre e contato, com visual profissional, textos claros e boa posição no Google. Feito para passar confiança para quem ainda não te conhece."
+        "eyebrow": "Service · Business websites",
+        "title": "A website that lives up to the company you've built",
+        "lead": "Company, services, about and contact pages with a professional look, clear copy and a good position on Google. Built to earn the trust of people who don't know you yet."
       },
       "who": {
-        "eyebrow": "Para quem é",
-        "title": "Faz sentido para você se…",
+        "eyebrow": "Who it's for",
+        "title": "It makes sense for you if…",
         "items": [
-          { "title": "Está sem site", "text": "Hoje a empresa depende só de Instagram ou indicação, e perde clientes que pesquisam antes de comprar." },
-          { "title": "Tem um site antigo", "text": "O site atual é lento, não funciona bem no celular ou não representa mais a empresa." },
-          { "title": "Atende fora do Brasil", "text": "Você precisa de um site bilíngue para apresentar a empresa a clientes de outros países." }
+          { "title": "You have no website", "text": "Today the company relies only on Instagram or referrals, and loses customers who research before they buy." },
+          { "title": "Your website is outdated", "text": "The current site is slow, doesn't work well on phones or no longer represents the company." },
+          { "title": "You serve clients abroad", "text": "You need a bilingual website to present the company to clients in other countries." }
         ]
       },
       "included": {
-        "eyebrow": "O que está incluso",
-        "title": "Tudo o que você recebe",
-        "text": "A proposta detalha cada item. Se algo não fizer sentido para o seu caso, a gente tira e o valor acompanha.",
+        "eyebrow": "What's included",
+        "title": "Everything you get",
+        "text": "The proposal details every item. If something doesn't make sense for your case, we take it out and the price goes down with it.",
         "items": [
-          "Páginas de início, serviços, sobre e contato",
-          "Design responsivo e acessível",
-          "Textos organizados junto com você",
-          "SEO técnico, sitemap e Google Search Console",
-          "Perfil da empresa no Google configurado",
-          "Painel para editar textos e imagens (opcional)",
-          "Blog para publicar conteúdo (opcional)",
-          "Versão em português e inglês (opcional)"
+          "Home, services, about and contact pages",
+          "Responsive and accessible design",
+          "Copy organized together with you",
+          "Technical SEO, sitemap and Google Search Console",
+          "Google Business Profile set up",
+          "Panel to edit text and images (optional)",
+          "Blog to publish content (optional)",
+          "Portuguese and English versions (optional)"
         ]
       },
       "steps": {
-        "eyebrow": "Como fazemos",
-        "title": "Etapas do projeto",
+        "eyebrow": "How we do it",
+        "title": "Project stages",
         "items": [
-          { "title": "Descoberta", "text": "Entendemos a empresa, os serviços e o que o cliente precisa encontrar." },
-          { "title": "Mapa do site e textos", "text": "Definimos as páginas, a navegação e o conteúdo de cada uma." },
-          { "title": "Design e desenvolvimento", "text": "Entregas semanais numa versão de teste para você revisar." },
-          { "title": "Publicação", "text": "Site no ar, com Google configurado, treinamento rápido e {adj} de ajustes." }
+          { "title": "Discovery", "text": "We understand the company, its services and what customers need to find." },
+          { "title": "Sitemap and copy", "text": "We define the pages, the navigation and the content of each one." },
+          { "title": "Design and development", "text": "Weekly deliveries on a test version (staging link) for you to review." },
+          { "title": "Launch", "text": "Website live, with Google set up, a quick training session and {adj} of adjustments." }
         ]
       },
       "pricing": {
-        "eyebrow": "Prazo e investimento",
-        "title": "Sem surpresa no meio do caminho",
+        "eyebrow": "Timeline and investment",
+        "title": "No surprises along the way",
         "cards": [
-          { "label": "Prazo típico", "value": "{siteTime}" },
-          { "label": "Investimento", "value": "Valor fechado na proposta" },
-          { "label": "Depois da entrega", "value": "{adj} de ajustes inclusos" }
+          { "label": "Typical timeline", "value": "{siteTime}" },
+          { "label": "Investment", "value": "Fixed price in the proposal" },
+          { "label": "After delivery", "value": "{adj} of adjustments included" }
         ],
-        "tech": "Tecnologias mais usadas neste serviço"
+        "tech": "Technologies most used for this service"
       },
       "faq": {
-        "eyebrow": "Perguntas frequentes",
-        "title": "Dúvidas sobre sites institucionais",
+        "eyebrow": "Frequently asked questions",
+        "title": "Questions about business websites",
         "items": [
-          { "q": "O site vai aparecer no Google?", "a": "Entregamos o site com a base técnica de SEO pronta e cadastrado no Google Search Console. A posição depende também do conteúdo e da concorrência do seu setor." },
-          { "q": "Consigo atualizar o site sozinho?", "a": "Sim, se você incluir o painel de edição. Ele permite trocar textos, imagens e publicar posts sem programador." },
-          { "q": "Vocês migram o meu site atual?", "a": "Sim. Aproveitamos o conteúdo que fizer sentido e configuramos redirecionamentos para não perder o que você já tem no Google." }
+          { "q": "Will the website show up on Google?", "a": "We deliver the website with the technical SEO groundwork in place and registered in Google Search Console. Your ranking also depends on your content and on the competition in your industry." },
+          { "q": "Can I update the website myself?", "a": "Yes, if you include the editing panel. It lets you change text and images and publish posts without a developer." },
+          { "q": "Can you migrate my current website?", "a": "Yes. We reuse the content that still makes sense and set up redirects so you don't lose what you already have on Google." }
         ]
       },
       "cta": {
-        "title": "Pronto para ter um site à altura da sua empresa?",
-        "text": "Conte o que você precisa. Você recebe resposta em até {resp}, com os próximos passos e uma estimativa inicial."
+        "title": "Ready for a website that lives up to your company?",
+        "text": "Tell us what you need. You'll get a reply within {resp}, with next steps and an initial estimate."
       }
     },
     "sistemas-sob-medida": {
       "hero": {
-        "eyebrow": "Serviço · Sistemas sob medida",
-        "title": "Sistemas que organizam a operação do seu negócio",
-        "lead": "Quando a planilha e o WhatsApp não dão mais conta, um sistema feito para o seu processo coloca agenda, estoque, financeiro e clientes num lugar só, com acesso para cada pessoa da equipe."
+        "eyebrow": "Service · Custom web systems",
+        "title": "Systems that organize how your business runs",
+        "lead": "When spreadsheets and WhatsApp can't keep up anymore, a system built around your process puts scheduling, inventory, finance and customers in one place, with access for each person on the team."
       },
-      "mockupLabel": "Exemplo de sistema",
+      "mockupLabel": "Example system",
       "who": {
-        "eyebrow": "Para quem é",
-        "title": "Faz sentido para você se…",
+        "eyebrow": "Who it's for",
+        "title": "It makes sense for you if…",
         "items": [
-          { "title": "Barbearias e salões", "text": "Agenda por profissional, comissões, controle de custos e histórico de clientes." },
-          { "title": "Lojas e revendas", "text": "Estoque com fotos, status de cada item, vendas e relatórios. Por exemplo, uma loja de carros." },
-          { "title": "Serviços em geral", "text": "Pedidos, orçamentos, equipe e financeiro de qualquer negócio que hoje vive em planilhas." }
+          { "title": "Barbershops and salons", "text": "Schedules per professional, commissions, cost control and customer history." },
+          { "title": "Shops and dealers", "text": "Inventory with photos, status for each item, sales and reports. For example, a car dealership." },
+          { "title": "Service businesses", "text": "Orders, quotes, team and finance for any business that lives in spreadsheets today." }
         ]
       },
       "included": {
-        "eyebrow": "O que está incluso",
-        "title": "Tudo o que você recebe",
-        "text": "A proposta detalha cada item. Se algo não fizer sentido para o seu caso, a gente tira e o valor acompanha.",
+        "eyebrow": "What's included",
+        "title": "Everything you get",
+        "text": "The proposal details every item. If something doesn't make sense for your case, we take it out and the price goes down with it.",
         "items": [
-          "Levantamento do processo atual junto com a sua equipe",
-          "Login com permissões por tipo de usuário",
-          "Painel administrativo e relatórios",
-          "Banco de dados com backups automáticos",
-          "Funciona no celular e no computador",
-          "Importação dos dados das suas planilhas",
-          "Hospedagem configurada e monitorada",
-          "Documentação e treinamento da equipe"
+          "Mapping of your current process together with your team",
+          "Login with permissions by user type",
+          "Admin dashboard and reports",
+          "Database with automatic backups",
+          "Works on phone and desktop",
+          "Import of the data in your spreadsheets",
+          "Hosting set up and monitored",
+          "Documentation and team training"
         ]
       },
       "steps": {
-        "eyebrow": "Como fazemos",
-        "title": "Etapas do projeto",
+        "eyebrow": "How we do it",
+        "title": "Project stages",
         "items": [
-          { "title": "Levantamento", "text": "Mapeamos o processo atual, quem usa o sistema e o que precisa sair dele." },
-          { "title": "Proposta por etapas", "text": "Dividimos o sistema em etapas, cada uma com escopo, prazo e valor fechados." },
-          { "title": "Desenvolvimento em ciclos", "text": "A cada etapa você recebe uma parte funcionando para testar com a equipe." },
-          { "title": "Implantação e suporte", "text": "Migração dos dados, treinamento e acompanhamento depois que o sistema entra em uso." }
+          { "title": "Discovery", "text": "We map the current process, who will use the system and what needs to come out of it." },
+          { "title": "Proposal in stages", "text": "We split the system into stages, each with a fixed scope, timeline and price." },
+          { "title": "Development in cycles", "text": "At each stage you get a working part to test with your team." },
+          { "title": "Rollout and support", "text": "Data migration, training and follow-up once the system is in use." }
         ]
       },
       "pricing": {
-        "eyebrow": "Prazo e investimento",
-        "title": "Sem surpresa no meio do caminho",
+        "eyebrow": "Timeline and investment",
+        "title": "No surprises along the way",
         "cards": [
-          { "label": "Prazo", "value": "Definido na proposta, por etapa" },
-          { "label": "Investimento", "value": "Valor fechado por etapa" },
-          { "label": "Depois da entrega", "value": "Suporte e manutenção mensal opcional" }
+          { "label": "Timeline", "value": "Set in the proposal, per stage" },
+          { "label": "Investment", "value": "Fixed price per stage" },
+          { "label": "After delivery", "value": "Optional support and monthly maintenance" }
         ],
-        "tech": "Tecnologias mais usadas neste serviço"
+        "tech": "Technologies most used for this service"
       },
       "faq": {
-        "eyebrow": "Perguntas frequentes",
-        "title": "Dúvidas sobre sistemas sob medida",
+        "eyebrow": "Frequently asked questions",
+        "title": "Questions about custom web systems",
         "items": [
-          { "q": "Por que não usar um sistema pronto?", "a": "Sistemas prontos funcionam bem para processos comuns. Quando o seu negócio tem regras próprias, um sistema sob medida evita adaptações, planilhas paralelas e mensalidades por usuário." },
-          { "q": "Quem é dono do sistema?", "a": "Você. Código-fonte, banco de dados e hospedagem ficam no seu nome, com documentação para qualquer desenvolvedor dar continuidade." },
-          { "q": "Dá para começar pequeno?", "a": "Sim, e é o que recomendamos. A primeira etapa resolve o problema mais urgente, e o sistema cresce conforme o uso." }
+          { "q": "Why not use off-the-shelf software?", "a": "Off-the-shelf software works well for common processes. When your business has its own rules, a custom system avoids workarounds, side spreadsheets and per-user monthly fees." },
+          { "q": "Who owns the system?", "a": "You do. Source code, database and hosting are in your name, with documentation so any developer can carry it forward." },
+          { "q": "Can we start small?", "a": "Yes, and that's what we recommend. The first stage solves the most urgent problem, and the system grows as it's used." }
         ]
       },
       "cta": {
-        "title": "Vamos mapear o sistema que o seu negócio precisa?",
-        "text": "Conte o que você precisa. Você recebe resposta em até {resp}, com os próximos passos e uma estimativa inicial."
+        "title": "Shall we map out the system your business needs?",
+        "text": "Tell us what you need. You'll get a reply within {resp}, with next steps and an initial estimate."
       }
     }
   },
 
   "projectsPage": {
     "hero": {
-      "eyebrow": "Projetos",
-      "title": "Experiência em produtos reais",
-      "lead": "Antes da Keelcode, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics. Os primeiros cases de clientes da Keelcode entram aqui assim que forem publicados."
+      "eyebrow": "Work",
+      "title": "Experience with real products",
+      "lead": "Before Keelcode, the founder built these products as a full stack developer at Nexus Advanced Analytics. Keelcode's first client case studies will be added here as soon as they're published."
     },
-    "listLabel": "Lista de projetos",
+    "listLabel": "List of projects",
     "stack": {
-      "eyebrow": "Tecnologia",
-      "title": "Stack usada nesses projetos"
+      "eyebrow": "Technology",
+      "title": "Stack used on these projects"
     },
     "cta": {
-      "title": "O próximo case pode ser o seu.",
-      "text": "Conte o que você precisa construir. Você recebe resposta em até {resp}."
+      "title": "The next case study could be yours.",
+      "text": "Tell us what you need to build. You'll get a reply within {resp}."
     }
   },
 
   "case": {
     "hero": {
-      "eyebrow": "Case · Plataforma web",
+      "eyebrow": "Case study · Web platform",
       "title": "GAUSS Capacity Planning",
-      "lead": "Plataforma de planejamento de capacidade desenvolvida pela Nexus Advanced Analytics. O fundador da Keelcode trabalhou no backend como dev full stack.",
-      "primary": "Ver o produto",
-      "secondary": "Todos os projetos"
+      "lead": "Capacity planning platform developed by Nexus Advanced Analytics. Keelcode's founder worked on the backend as a full stack developer.",
+      "primary": "View the product",
+      "secondary": "All work"
     },
-    "overviewLabel": "Visão geral do projeto",
-    "image": "[Print principal do GAUSS Capacity Planning]",
+    "overviewLabel": "Project overview",
+    "image": "[Main GAUSS Capacity Planning screenshot]",
     "facts": [
-      { "label": "Empresa", "value": "Nexus Advanced Analytics" },
-      { "label": "Papel", "value": "Desenvolvimento backend" },
-      { "label": "Tipo", "value": "Plataforma web (SaaS)" },
+      { "label": "Company", "value": "Nexus Advanced Analytics" },
+      { "label": "Role", "value": "Backend development" },
+      { "label": "Type", "value": "Web platform (SaaS)" },
       { "label": "Stack", "value": "C#, ASP.NET Core, Entity Framework, MySQL" }
     ],
     "context": {
-      "eyebrow": "Contexto",
-      "title": "O problema",
-      "text": "[Descreva em 2 ou 3 frases o problema que a plataforma resolve para os clientes da Nexus e por que planejar capacidade é difícil sem ela.]"
+      "eyebrow": "Context",
+      "title": "The problem",
+      "text": "[Describe in 2 or 3 sentences the problem the platform solves for Nexus's clients and why capacity planning is hard without it.]"
     },
     "work": {
-      "eyebrow": "O que foi feito",
-      "title": "Contribuição no backend",
-      "text": "Trabalho no backend da plataforma, em C# e ASP.NET Core, com arquitetura em camadas e Entity Framework sobre MySQL.",
+      "eyebrow": "What was done",
+      "title": "Backend contribution",
+      "text": "Work on the platform's backend, in C# and ASP.NET Core, with a layered architecture and Entity Framework on MySQL.",
       "items": [
-        "Importação de planilhas processada em fila, com validação dos dados antes de entrar no sistema",
-        "Endpoints de consulta de previsões otimizados para evitar consultas repetidas ao banco",
-        "Relacionamentos entre cenários e escalas modelados no banco com Entity Framework",
-        "Operações de exclusão em transação, para manter os dados consistentes"
+        "Queue-based spreadsheet imports, with data validated before it enters the system",
+        "Forecast query endpoints optimized to avoid repeated database queries",
+        "Relationships between scenarios and schedules modeled in the database with Entity Framework",
+        "Delete operations wrapped in transactions to keep the data consistent"
       ]
     },
     "learn": {
-      "eyebrow": "Aprendizados",
-      "title": "O que levamos para os projetos da Keelcode",
-      "text": "[Escreva 2 ou 3 aprendizados deste projeto que você aplica nos sistemas dos seus clientes: por exemplo, validar dados importados de planilhas e pensar na integridade do banco desde o início.]"
+      "eyebrow": "Lessons learned",
+      "title": "What we bring to Keelcode projects",
+      "text": "[Write 2 or 3 lessons from this project that you apply to your clients' systems: for example, validating data imported from spreadsheets and thinking about database integrity from the start.]"
     },
     "cta": {
-      "title": "Precisa de um sistema com essa robustez?",
-      "text": "A mesma forma de trabalhar, aplicada ao tamanho e ao orçamento do seu negócio."
+      "title": "Need a system this robust?",
+      "text": "The same way of working, scaled to the size and budget of your business."
     }
   },
 
   "about": {
     "hero": {
-      "eyebrow": "Sobre a Keelcode",
-      "title": "A quilha é o que mantém o barco estável e no rumo.",
-      "lead": "É isso que queremos ser para os nossos clientes: a parte técnica firme que deixa você focar no negócio. A Keelcode Tech é uma software house de São Paulo que desenvolve sites e sistemas sob medida para empresas no Brasil e no exterior.",
-      "primary": "Falar com a gente",
-      "secondary": "Ver serviços"
+      "eyebrow": "About Keelcode",
+      "title": "The keel is what keeps a boat steady and on course.",
+      "lead": "That's what we want to be for our clients: the solid technical foundation that lets you focus on your business. Keelcode Tech is a software studio from São Paulo that builds websites and custom systems for companies in Brazil and abroad.",
+      "primary": "Talk to us",
+      "secondary": "See services"
     },
     "who": {
-      "eyebrow": "Quem somos",
-      "title": "Uma software house feita para quem não é da área de tecnologia",
-      "p1": "A maioria dos nossos clientes não quer saber de framework ou banco de dados. Eles querem vender mais, parar de perder tempo com planilhas e ter uma presença online que passe confiança. Nosso trabalho é transformar essa necessidade em um site ou sistema que funcione, sem jargão e sem surpresas.",
-      "p2": "Atendemos pequenos e médios negócios no Brasil e empresas de outros países que procuram um parceiro técnico confiável, com comunicação clara em português ou em inglês.",
+      "eyebrow": "Who we are",
+      "title": "A software studio built for people outside the tech world",
+      "p1": "Most of our clients don't care about frameworks or databases. They want to sell more, stop wasting time on spreadsheets and have an online presence that earns trust. Our job is to turn that need into a website or system that works, with no jargon and no surprises.",
+      "p2": "We work with small and mid-sized businesses in Brazil and with companies from other countries looking for a reliable technical partner, with clear communication in Portuguese or English.",
       "facts": [
-        { "label": "Sede", "value": "São Paulo, Brasil" },
-        { "label": "Atendimento", "value": "Brasil e exterior" },
-        { "label": "Idiomas", "value": "Português e inglês" },
-        { "label": "Especialidade", "value": "Sites, landing pages e sistemas web" },
-        { "label": "Modelo", "value": "Projetos com escopo e valor fechados" },
-        { "label": "Depois da entrega", "value": "Suporte e manutenção mensal" }
+        { "label": "Headquarters", "value": "São Paulo, Brazil" },
+        { "label": "Clients", "value": "Brazil and abroad" },
+        { "label": "Languages", "value": "Portuguese and English" },
+        { "label": "Specialty", "value": "Websites, landing pages and web systems" },
+        { "label": "Model", "value": "Projects with fixed scope and price" },
+        { "label": "After delivery", "value": "Support and monthly maintenance" }
       ]
     },
     "purpose": {
-      "eyebrow": "Propósito",
-      "title": "Por que a Keelcode existe",
+      "eyebrow": "Purpose",
+      "title": "Why Keelcode exists",
       "items": [
-        { "title": "Missão", "text": "Levar a pequenos e médios negócios o mesmo cuidado técnico de grandes produtos de software, com escopo claro, preço justo e código que dura." },
-        { "title": "Visão", "text": "Ser a primeira escolha de quem precisa de um parceiro técnico de confiança, no Brasil e fora dele." },
-        { "title": "O nome", "text": "Keel é quilha em inglês: a peça escondida no fundo do barco que garante estabilidade e direção. É o papel que a tecnologia deve ter no seu negócio." }
+        { "title": "Mission", "text": "To bring small and mid-sized businesses the same technical care as large software products, with a clear scope, a fair price and code that lasts." },
+        { "title": "Vision", "text": "To be the first choice for anyone who needs a trustworthy technical partner, in Brazil and beyond." },
+        { "title": "The name", "text": "A keel is the hidden part at the bottom of a boat that provides stability and direction. That's the role technology should play in your business." }
       ]
     },
     "values": {
-      "eyebrow": "Valores",
-      "title": "Como a gente trabalha",
+      "eyebrow": "Values",
+      "title": "How we work",
       "items": [
-        { "title": "Transparência", "text": "Escopo, prazo e valor por escrito. Se algo mudar, você fica sabendo antes." },
-        { "title": "Código sólido", "text": "Tecnologias maduras, código organizado e documentação para o projeto durar." },
-        { "title": "Comunicação direta", "text": "Você fala com quem desenvolve, sem intermediários e sem jargão." },
-        { "title": "Parceria longa", "text": "O objetivo é continuar ajudando o seu negócio depois da entrega." }
+        { "title": "Transparency", "text": "Scope, timeline and price in writing. If anything changes, you know beforehand." },
+        { "title": "Solid code", "text": "Mature technologies, organized code and documentation so the project lasts." },
+        { "title": "Direct communication", "text": "You talk to the person who builds it, with no middlemen and no jargon." },
+        { "title": "Long-term partnership", "text": "The goal is to keep helping your business after delivery." }
       ]
     },
     "model": {
-      "eyebrow": "Modelo de trabalho",
-      "title": "Enxuta por escolha",
-      "p1": "A Keelcode é uma operação enxuta: cada projeto tem um único responsável técnico, que conduz tudo do começo ao fim. Quando o projeto pede, trazemos especialistas parceiros, como designers e testadores, sempre sob a mesma coordenação.",
-      "p2": "Isso mantém o custo justo para pequenos negócios e garante que quem conversou com você no começo é quem entrega no final.",
+      "eyebrow": "How we're set up",
+      "title": "Lean by choice",
+      "p1": "Keelcode is a lean operation: each project has a single technical lead who runs everything from start to finish. When a project calls for it, we bring in partner specialists, such as designers and testers, always under the same coordination.",
+      "p2": "This keeps costs fair for small businesses and ensures that the person you talked to at the start is the one who delivers at the end.",
       "items": [
-        "Um responsável técnico do início ao fim",
-        "Especialistas parceiros quando o projeto pede",
-        "Reuniões online no fuso do cliente",
-        "Documentação entregue com cada projeto"
+        "One technical lead from start to finish",
+        "Partner specialists when the project calls for it",
+        "Online meetings in the client's time zone",
+        "Documentation delivered with every project"
       ]
     },
     "cta": {
-      "title": "Vamos construir algo juntos?",
-      "text": "Conte o que você precisa. Você recebe resposta em até {resp}."
+      "title": "Shall we build something together?",
+      "text": "Tell us what you need. You'll get a reply within {resp}."
     }
   },
 
   "contact": {
     "hero": {
-      "eyebrow": "Contato e orçamento",
-      "title": "Conte o que você precisa construir",
-      "lead": "Quanto mais detalhes você der, mais precisa será a nossa resposta. Nenhum campo exige conhecimento técnico."
+      "eyebrow": "Contact and quote",
+      "title": "Tell us what you need to build",
+      "lead": "The more detail you give, the more accurate our reply will be. No field requires technical knowledge."
     },
-    "sectionLabel": "Formulário de orçamento",
+    "sectionLabel": "Quote request form",
     "form": {
       "type": {
-        "legend": "O que você precisa?",
+        "legend": "What do you need?",
         "options": {
-          "landing-page": { "title": "Landing page", "text": "Página única para campanha ou captação" },
-          "site": { "title": "Site institucional", "text": "Site completo da empresa" },
-          "sistema": { "title": "Sistema sob medida", "text": "Painel com login e banco de dados" },
-          "nao-sei": { "title": "Ainda não sei", "text": "A gente te ajuda a definir" }
+          "landing-page": { "title": "Landing page", "text": "A single page for a campaign or lead capture" },
+          "site": { "title": "Business website", "text": "A complete company website" },
+          "sistema": { "title": "Custom web system", "text": "Dashboard with login and database" },
+          "nao-sei": { "title": "Not sure yet", "text": "We'll help you figure it out" }
         }
       },
-      "name": { "label": "Nome", "placeholder": "Seu nome" },
-      "email": { "label": "E-mail", "placeholder": "voce@empresa.com" },
-      "company": { "label": "Empresa", "placeholder": "Nome da empresa" },
-      "whatsapp": { "label": "WhatsApp", "placeholder": "(11) 90000-0000" },
-      "optional": "(opcional)",
+      "name": { "label": "Name", "placeholder": "Your name" },
+      "email": { "label": "Email", "placeholder": "you@company.com" },
+      "company": { "label": "Company", "placeholder": "Company name" },
+      "whatsapp": { "label": "WhatsApp", "placeholder": "+1 555 000 0000" },
+      "optional": "(optional)",
       "when": {
-        "label": "Para quando você precisa?",
+        "label": "When do you need it?",
         "options": {
-          "sem-pressa": "Sem pressa",
-          "semanas": "Nas próximas semanas",
-          "1-mes": "Em até 1 mês",
-          "data": "Tenho uma data definida"
+          "sem-pressa": "No rush",
+          "semanas": "In the next few weeks",
+          "1-mes": "Within 1 month",
+          "data": "I have a set date"
         }
       },
       "source": {
-        "label": "Como conheceu a Keelcode?",
+        "label": "How did you hear about Keelcode?",
         "options": {
-          "indicacao": "Indicação",
+          "indicacao": "Referral",
           "google": "Google",
           "linkedin": "LinkedIn",
           "instagram": "Instagram",
-          "outro": "Outro"
+          "outro": "Other"
         }
       },
       "message": {
-        "label": "Conte sobre o projeto",
-        "placeholder": "O que o seu negócio faz, qual problema quer resolver e se já tem alguma referência"
+        "label": "Tell us about the project",
+        "placeholder": "What your business does, what problem you want to solve and whether you already have any references"
       },
-      "honeypot": "Deixe este campo em branco",
-      "privacy": "Sem compromisso. Seus dados são usados só para responder este pedido.",
-      "submit": "Enviar pedido de orçamento",
-      "sending": "Enviando…",
-      "success": "Pedido enviado! Respondemos em até {resp}.",
-      "error": "Não foi possível enviar agora. Tente de novo em alguns minutos.",
-      "invalid": "Confira os campos destacados.",
+      "honeypot": "Leave this field empty",
+      "privacy": "No commitment. Your details are only used to reply to this request.",
+      "submit": "Send quote request",
+      "sending": "Sending…",
+      "success": "Request sent! We'll reply within {resp}.",
+      "error": "We couldn't send your request right now. Please try again in a few minutes.",
+      "invalid": "Please check the highlighted fields.",
       "errors": {
-        "name": "Informe o seu nome (pelo menos 2 letras).",
-        "email": "Informe um e-mail válido.",
-        "message": "Conte um pouco mais sobre o projeto (pelo menos 10 caracteres)."
+        "name": "Enter your name (at least 2 letters).",
+        "email": "Enter a valid email address.",
+        "message": "Tell us a bit more about the project (at least 10 characters)."
       }
     },
     "next": {
-      "title": "O que acontece depois",
+      "title": "What happens next",
       "items": [
-        { "title": "Resposta em até {resp}", "text": "Lemos o seu pedido e respondemos com perguntas ou uma sugestão de conversa." },
-        { "title": "Conversa de 30 minutos", "text": "Uma chamada online para entender o negócio e o escopo." },
-        { "title": "Proposta em até {prop}", "text": "Escopo, prazo e valor fechado por escrito." }
+        { "title": "Reply within {resp}", "text": "We read your request and reply with questions or a suggested call." },
+        { "title": "30-minute conversation", "text": "An online call to understand the business and the scope." },
+        { "title": "Proposal within {prop}", "text": "Scope, timeline and fixed price in writing." }
       ]
     },
     "direct": {
-      "title": "Prefere falar direto?",
-      "hours": "Segunda a sexta, {hours}"
+      "title": "Prefer to talk directly?",
+      "hours": "Monday to Friday, {hours}"
     }
   },
 
   "meta": {
     "siteName": "Keelcode Tech",
     "home": {
-      "title": "Keelcode Tech — Software sob medida para empresas",
-      "description": "A Keelcode Tech projeta e desenvolve sites, landing pages e sistemas web com escopo claro, valor fechado e código entregue para você. Atendemos pequenos negócios no Brasil e empresas no exterior."
+      "title": "Keelcode Tech — Custom software for growing companies",
+      "description": "Keelcode Tech designs and builds websites, landing pages and web systems with a clear scope, a fixed price and code that's handed over to you. We work with small businesses in Brazil and companies abroad."
     },
-    "services": { "title": "Serviços" },
+    "services": { "title": "Services" },
     "landing-pages": { "title": "Landing pages" },
-    "sites-institucionais": { "title": "Sites institucionais" },
-    "sistemas-sob-medida": { "title": "Sistemas sob medida" },
-    "projects": { "title": "Projetos" },
-    "case": { "title": "Case GAUSS Capacity Planning" },
-    "about": { "title": "Sobre" },
-    "contact": { "title": "Contato e orçamento" }
+    "sites-institucionais": { "title": "Business websites" },
+    "sistemas-sob-medida": { "title": "Custom web systems" },
+    "projects": { "title": "Work" },
+    "case": { "title": "GAUSS Capacity Planning case study" },
+    "about": { "title": "About" },
+    "contact": { "title": "Contact and quote" }
   }
 }

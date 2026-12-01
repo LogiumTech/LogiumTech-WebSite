@@ -6,7 +6,7 @@ export function ArrowLink({ href, children }: { href: Href; children: ReactNode 
   return (
     <SmartLink
       href={href}
-      className="inline-flex min-h-11 items-center gap-2 self-start text-[15px] font-semibold text-acct no-underline hover:text-heading"
+      className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold text-acct no-underline hover:text-heading"
     >
       {children}
       <ArrowRight size={16} strokeWidth={1.8} aria-hidden="true" />

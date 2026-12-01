@@ -37,7 +37,8 @@ export function PageHero({
               {title}
             </h1>
             <p className="m-0 max-w-[640px] text-[17px] leading-[1.65] text-mut lg:text-[19px]">{lead}</p>
-            {actions ? <div className="flex flex-wrap gap-3 pt-1">{actions}</div> : null}
+            {/* Sem botões, a linha continua ocupando o espaço (como no design). */}
+            <div className="flex flex-wrap gap-3 pt-1">{actions}</div>
           </div>
           {visual ? <div className="min-w-0 flex-[1_1_380px]">{visual}</div> : null}
         </div>

@@ -20,8 +20,6 @@ export function ServicesDropdown() {
   const buttonRef = useRef<HTMLButtonElement>(null);
   const linkRefs = useRef<Array<HTMLAnchorElement | null>>([]);
 
-  const isActive = pathname.startsWith("/servicos");
-
   useEffect(() => {
     if (!open) return;
     const onPointer = (e: PointerEvent) => {
@@ -88,8 +86,7 @@ export function ServicesDropdown() {
         onClick={() => setOpen((v) => !v)}
         onKeyDown={onButtonKey}
         className={cn(
-          "flex min-h-11 cursor-pointer items-center gap-1 border-0 bg-transparent p-0 font-sans text-[15px] font-medium hover:text-heading",
-          isActive ? "text-heading" : "text-ink2",
+          "flex min-h-11 cursor-pointer items-center gap-1 border-0 bg-transparent p-0 font-sans text-[15px] font-medium text-ink2 hover:text-heading",
         )}
       >
         {t("nav.services")}

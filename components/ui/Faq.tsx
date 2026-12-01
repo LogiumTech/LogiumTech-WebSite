@@ -5,10 +5,10 @@ export function Faq({ items }: { items: FaqItem[] }) {
     <div className="max-w-[860px] border-t border-line2">
       {items.map((item) => (
         <details key={item.q} className="border-b border-line2">
-          <summary className="flex min-h-11 items-center justify-between gap-4 py-[22px] font-display text-[19px] font-semibold text-heading">
+          <summary className="flex min-h-[88px] items-center justify-between gap-4 py-[22px] font-display text-[19px] font-semibold text-heading">
             {item.q}
             <span
-              className="faq-plus font-sans text-2xl font-normal leading-none text-acct transition-transform duration-200 motion-reduce:transition-none"
+              className="faq-plus font-sans text-2xl font-normal text-acct transition-transform duration-200 motion-reduce:transition-none"
               aria-hidden="true"
             >
               +

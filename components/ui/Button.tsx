@@ -5,7 +5,8 @@ import { SmartLink, type Href } from "./SmartLink";
 type Variant = "primary" | "secondary" | "onBand";
 
 const base =
-  "inline-flex min-h-12 items-center gap-2 rounded-[10px] border px-6 text-base font-semibold no-underline transition-colors";
+  // 48px de área interna + 1px de borda em cima e embaixo, como no design.
+  "inline-flex min-h-[50px] items-center gap-2 rounded-[10px] border px-6 text-base font-semibold no-underline transition-colors";
 
 const variants: Record<Variant, string> = {
   primary: "border-primary bg-primary text-white hover:border-primary-hover hover:bg-primary-hover",

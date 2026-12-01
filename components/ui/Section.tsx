@@ -30,7 +30,8 @@ export function Section({
     >
       <div
         className={cn(
-          "mx-auto flex max-w-[1200px] flex-col gap-12 px-5 py-16 lg:px-6 lg:py-[104px]",
+          "mx-auto flex max-w-[1200px] flex-col px-5 py-16 lg:px-6 lg:py-[104px]",
+          !innerClassName?.includes("gap-") && "gap-12",
           innerClassName,
         )}
       >
