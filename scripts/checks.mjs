@@ -76,9 +76,9 @@ const browser = await chromium.launch();
 {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   await page.goto(BASE + "/servicos/sistemas-sob-medida");
-  await page.locator("header").getByRole("link", { name: "English" }).click();
+  await page.locator("header").getByRole("link", { name: "EN", exact: true }).click();
   await page.waitForURL("**/en/services/custom-systems");
-  await page.locator("header").getByRole("link", { name: "Português" }).click();
+  await page.locator("header").getByRole("link", { name: "PT", exact: true }).click();
   await page.waitForURL((u) => u.pathname === "/servicos/sistemas-sob-medida");
   ok("seletor PT | EN leva à página equivalente");
   await page.close();

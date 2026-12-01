@@ -1,6 +1,7 @@
 {
   "common": {
     "skip": "Skip to content",
+    "homeSuffix": "home page",
     "logoLabel": "Keelcode Tech, home page",
     "nav": {
       "label": "Main",

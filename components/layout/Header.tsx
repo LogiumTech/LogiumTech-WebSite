@@ -28,8 +28,8 @@ export function Header() {
   return (
     <header className="border-b border-line bg-bg">
       <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-x-4 gap-y-3 px-6 py-3.5">
-        <Link href="/" aria-label={t("logoLabel")} className="flex min-h-11 items-center no-underline">
-          <Logo />
+        <Link href="/" className="flex min-h-11 items-center no-underline">
+          <Logo srSuffix={t("homeSuffix")} />
         </Link>
 
         <nav aria-label={t("nav.label")} className="hidden items-center gap-8 text-[15px] font-medium lg:flex">

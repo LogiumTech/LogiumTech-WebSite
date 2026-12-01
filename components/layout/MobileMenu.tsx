@@ -110,11 +110,10 @@ export function MobileMenu() {
               <div className="flex items-center justify-between gap-4 border-b border-line px-6 py-3.5">
                 <Link
                   href="/"
-                  aria-label={t("logoLabel")}
                   className="flex min-h-11 items-center no-underline"
                   onClick={() => setOpen(false)}
                 >
-                  <Logo />
+                  <Logo srSuffix={t("homeSuffix")} />
                 </Link>
                 <button ref={closeRef} type="button" aria-label={t("nav.closeMenu")} onClick={close} className={iconButton}>
                   <X size={20} strokeWidth={1.8} aria-hidden="true" />

@@ -41,7 +41,7 @@ export function LocaleSwitch({ className }: { className?: string }) {
             locale={l}
             lang={l === "pt" ? "pt-BR" : "en"}
             hrefLang={l === "pt" ? "pt-BR" : "en"}
-            aria-label={l === "pt" ? t("ptFull") : t("enFull")}
+            title={l === "pt" ? t("ptFull") : t("enFull")}
             className="relative rounded-full px-3 py-1.5 leading-none text-mut no-underline after:absolute after:-inset-y-[10px] after:inset-x-0 after:content-[''] hover:text-heading"
           >
             {t(l)}
