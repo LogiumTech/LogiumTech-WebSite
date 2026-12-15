@@ -1,5 +1,5 @@
 // Screenshots de página inteira de todas as rotas (390px e 1440px, claro e escuro) e
-// montagem lado a lado com as referências de keelcode-site-handoff/referencias/imagens.
+// montagem lado a lado com as referências de logium-site-handoff/referencias/imagens.
 // Uso: npm run build && npx next start -p 3100  (em outro terminal)
 //      node scripts/screenshots.mjs [filtro]
 import { chromium } from "playwright";

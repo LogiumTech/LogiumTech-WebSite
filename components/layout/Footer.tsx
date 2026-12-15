@@ -29,7 +29,7 @@ export async function Footer() {
           <div className="flex max-w-[340px] flex-col gap-4">
             <Link href="/" aria-label={t("logoLabel")} className="relative flex items-center gap-2.5 self-start no-underline after:absolute after:-inset-y-2 after:inset-x-0 after:content-['']">
               <LogoMark size={28} onDark />
-              <span className="font-display text-[19px] font-bold text-white">Keelcode Tech</span>
+              <span className="font-display text-[19px] font-bold text-white">Logium Tech</span>
             </Link>
             <p className="m-0 text-[15px] leading-[1.6] text-on-dark-mut">{t("footer.tagline")}</p>
           </div>

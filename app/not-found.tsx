@@ -8,7 +8,7 @@ export default function GlobalNotFound() {
         <h1>404</h1>
         <p>
           <Link href="/" style={{ color: "#1D5DB8" }}>
-            Keelcode Tech
+            Logium Tech
           </Link>
         </p>
       </body>

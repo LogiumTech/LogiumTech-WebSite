@@ -45,7 +45,7 @@ export const viewport: Viewport = {
 export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(siteUrl),
-    applicationName: "Keelcode Tech",
+    applicationName: "Logium Tech",
     icons: {
       icon: [
         { url: "/favicon.ico", sizes: "48x48" },
@@ -74,7 +74,7 @@ export default async function LocaleLayout({
   const organization = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Keelcode Tech",
+    name: "Logium Tech",
     url: absoluteUrl("/", locale as Locale),
     logo: `${siteUrl}/icon-512.png`,
     description: t("footer.tagline"),

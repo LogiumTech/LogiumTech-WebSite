@@ -1,7 +1,7 @@
-# Keelcode Tech: site institucional
+# Logium Tech: site institucional
 
 Next.js 15 (App Router) + TypeScript strict + Tailwind CSS v4 + next-intl (PT/EN) + next-themes + zod.
-O design aprovado e o material de referência estão em `keelcode-site-handoff/`.
+O design aprovado e o material de referência estão em `logium-site-handoff/`.
 
 ## Como rodar
 
@@ -41,7 +41,7 @@ Requisitos: Node 20 ou mais novo.
 | Chips de tecnologia da Início e de Projetos | `content/stack.ts` |
 | Rotas PT/EN | `i18n/routing.ts` (`pathnames`) |
 | Cores, fontes e raios | `app/globals.css` (tokens do tema claro e escuro) |
-| Logo, favicons e imagem OG | `public/` (copiados de `keelcode-site-handoff/logo/`) |
+| Logo, favicons e imagem OG | `public/` (copiados de `logium-site-handoff/logo/`) |
 
 ### Placeholders que continuam visíveis entre [colchetes]
 

@@ -12,7 +12,7 @@ chunk = int(sys.argv[3]) if len(sys.argv) > 3 else 1600
 out_dir = Path(sys.argv[4]) if len(sys.argv) > 4 else Path("screenshots/compare")
 out_dir.mkdir(parents=True, exist_ok=True)
 
-ref = Image.open(f"keelcode-site-handoff/referencias/imagens/{name}.jpg").convert("RGB")
+ref = Image.open(f"logium-site-handoff/referencias/imagens/{name}.jpg").convert("RGB")
 cur = Image.open(f"screenshots/{name}.png").convert("RGB")
 w = ref.width
 if cur.width != w:

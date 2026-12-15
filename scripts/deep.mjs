@@ -7,7 +7,7 @@ import { resolve } from "node:path";
 const [refName, route, w, idx] = process.argv.slice(2);
 const width = Number(w);
 const variant = width >= 1024 ? "wide" : "compact";
-const refUrl = pathToFileURL(resolve(`keelcode-site-handoff/referencias/html/S-${refName}-${variant}.html`)).href;
+const refUrl = pathToFileURL(resolve(`logium-site-handoff/referencias/html/S-${refName}-${variant}.html`)).href;
 const siteUrl = (process.env.BASE_URL || "http://localhost:3100") + route;
 
 const measure = (page) =>

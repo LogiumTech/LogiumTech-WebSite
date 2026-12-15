@@ -5,7 +5,7 @@ import { htmlLang, routing, type AppPathname, type Locale } from "@/i18n/routing
 /** Domínio público. Defina NEXT_PUBLIC_SITE_URL antes de publicar (ver .env.example). */
 export const siteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000")
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://logiumtech.com")
 ).replace(/\/$/, "");
 
 export function localizedPath(href: AppPathname, locale: Locale): string {
@@ -17,7 +17,7 @@ export function absoluteUrl(href: AppPathname, locale: Locale): string {
   return `${siteUrl}${path === "/" ? "" : path}` || siteUrl;
 }
 
-/** Metadata comum: título "Página — Keelcode Tech", canonical, hreflang e Open Graph. */
+/** Metadata comum: título "Página — Logium Tech", canonical, hreflang e Open Graph. */
 export function pageMetadata({
   href,
   locale,
@@ -35,20 +35,20 @@ export function pageMetadata({
   for (const l of routing.locales) languages[htmlLang[l]] = absoluteUrl(href, l);
   languages["x-default"] = absoluteUrl(href, routing.defaultLocale);
 
-  const fullTitle = absoluteTitle ? title : `${title} — Keelcode Tech`;
+  const fullTitle = absoluteTitle ? title : `${title} — Logium Tech`;
   return {
-    title: absoluteTitle ? { absolute: title } : title,
+    title: { absolute: fullTitle },
     description,
     alternates: { canonical: absoluteUrl(href, locale), languages },
     openGraph: {
       type: "website",
-      siteName: "Keelcode Tech",
+      siteName: "Logium Tech",
       locale: locale === "pt" ? "pt_BR" : "en_US",
       alternateLocale: locale === "pt" ? ["en_US"] : ["pt_BR"],
       url: absoluteUrl(href, locale),
       title: fullTitle,
       description,
-      images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Keelcode Tech" }],
+      images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Logium Tech" }],
     },
     twitter: {
       card: "summary_large_image",

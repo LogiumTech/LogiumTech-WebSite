@@ -3,7 +3,7 @@ import { chromium } from "playwright";
 import { readFileSync } from "node:fs";
 
 const BASE = process.env.BASE_URL || "http://localhost:3100";
-const md = readFileSync("keelcode-site-handoff/docs/CONTEUDO.md", "utf8");
+const md = readFileSync("logium-site-handoff/docs/CONTEUDO.md", "utf8");
 const pages = md.split(/^## /m).slice(1);
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });

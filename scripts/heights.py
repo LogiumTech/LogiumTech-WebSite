@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image
 
-for ref in sorted(Path("keelcode-site-handoff/referencias/imagens").glob("*.jpg")):
+for ref in sorted(Path("logium-site-handoff/referencias/imagens").glob("*.jpg")):
     cur = Path("screenshots") / (ref.stem + ".png")
     if not cur.exists():
         continue

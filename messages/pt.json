@@ -2,7 +2,7 @@
   "common": {
     "skip": "Pular para o conteúdo",
     "homeSuffix": "página inicial",
-    "logoLabel": "Keelcode Tech, página inicial",
+    "logoLabel": "Logium Tech, página inicial",
     "nav": {
       "label": "Principal",
       "services": "Serviços",
@@ -99,7 +99,7 @@
       "services": "Serviços",
       "company": "Empresa",
       "talk": "Fale com a gente",
-      "copyright": "© {year} Keelcode Tech · São Paulo, Brasil",
+      "copyright": "© {year} Logium Tech · São Paulo, Brasil",
       "languages": "Idiomas"
     },
     "notFound": {
@@ -112,7 +112,7 @@
     "hero": {
       "eyebrow": "Software house · São Paulo",
       "title": "Software sob medida para empresas que querem crescer com segurança.",
-      "lead": "A Keelcode Tech projeta e desenvolve sites, landing pages e sistemas web com escopo claro, valor fechado e código entregue para você. Atendemos pequenos negócios no Brasil e empresas no exterior.",
+      "lead": "A Logium Tech projeta e desenvolve sites, landing pages e sistemas web com escopo claro, valor fechado e código entregue para você. Atendemos pequenos negócios no Brasil e empresas no exterior.",
       "secondary": "Conhecer serviços",
       "note": "Resposta em até {resp}."
     },
@@ -128,12 +128,12 @@
     "work": {
       "eyebrow": "Experiência",
       "title": "Produtos em produção, usados todos os dias",
-      "text": "Antes da Keelcode, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics.",
+      "text": "Antes da Logium, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics.",
       "all": "Ver todos os projetos"
     },
     "commitments": {
       "eyebrow": "Compromissos",
-      "title": "O que você pode esperar da Keelcode",
+      "title": "O que você pode esperar da Logium",
       "items": [
         { "title": "Valor fechado", "text": "O preço da proposta não muda no meio do projeto, a não ser que você peça algo novo." },
         { "title": "O código é seu", "text": "Código-fonte, domínio, hospedagem e acessos ficam no seu nome." },
@@ -382,7 +382,7 @@
     "hero": {
       "eyebrow": "Projetos",
       "title": "Experiência em produtos reais",
-      "lead": "Antes da Keelcode, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics. Os primeiros cases de clientes da Keelcode entram aqui assim que forem publicados."
+      "lead": "Antes da Logium, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics. Os primeiros cases de clientes da Logium entram aqui assim que forem publicados."
     },
     "listLabel": "Lista de projetos",
     "stack": {
@@ -399,7 +399,7 @@
     "hero": {
       "eyebrow": "Case · Plataforma web",
       "title": "GAUSS Capacity Planning",
-      "lead": "Plataforma de planejamento de capacidade desenvolvida pela Nexus Advanced Analytics. O fundador da Keelcode trabalhou no backend como dev full stack.",
+      "lead": "Plataforma de planejamento de capacidade desenvolvida pela Nexus Advanced Analytics. O fundador da Logium trabalhou no backend como dev full stack.",
       "primary": "Ver o produto",
       "secondary": "Todos os projetos"
     },
@@ -429,7 +429,7 @@
     },
     "learn": {
       "eyebrow": "Aprendizados",
-      "title": "O que levamos para os projetos da Keelcode",
+      "title": "O que levamos para os projetos da Logium",
       "text": "[Escreva 2 ou 3 aprendizados deste projeto que você aplica nos sistemas dos seus clientes: por exemplo, validar dados importados de planilhas e pensar na integridade do banco desde o início.]"
     },
     "cta": {
@@ -440,9 +440,9 @@
 
   "about": {
     "hero": {
-      "eyebrow": "Sobre a Keelcode",
-      "title": "A quilha é o que mantém o barco estável e no rumo.",
-      "lead": "É isso que queremos ser para os nossos clientes: a parte técnica firme que deixa você focar no negócio. A Keelcode Tech é uma software house de São Paulo que desenvolve sites e sistemas sob medida para empresas no Brasil e no exterior.",
+      "eyebrow": "Sobre a Logium",
+      "title": "[significado do nome Logium]",
+      "lead": "[significado do nome Logium] A Logium Tech é uma software house de São Paulo que desenvolve sites e sistemas sob medida para empresas no Brasil e no exterior.",
       "primary": "Falar com a gente",
       "secondary": "Ver serviços"
     },
@@ -462,11 +462,11 @@
     },
     "purpose": {
       "eyebrow": "Propósito",
-      "title": "Por que a Keelcode existe",
+      "title": "Por que a Logium existe",
       "items": [
         { "title": "Missão", "text": "Levar a pequenos e médios negócios o mesmo cuidado técnico de grandes produtos de software, com escopo claro, preço justo e código que dura." },
         { "title": "Visão", "text": "Ser a primeira escolha de quem precisa de um parceiro técnico de confiança, no Brasil e fora dele." },
-        { "title": "O nome", "text": "Keel é quilha em inglês: a peça escondida no fundo do barco que garante estabilidade e direção. É o papel que a tecnologia deve ter no seu negócio." }
+        { "title": "O nome", "text": "[significado do nome Logium]" }
       ]
     },
     "values": {
@@ -482,7 +482,7 @@
     "model": {
       "eyebrow": "Modelo de trabalho",
       "title": "Enxuta por escolha",
-      "p1": "A Keelcode é uma operação enxuta: cada projeto tem um único responsável técnico, que conduz tudo do começo ao fim. Quando o projeto pede, trazemos especialistas parceiros, como designers e testadores, sempre sob a mesma coordenação.",
+      "p1": "A Logium é uma operação enxuta: cada projeto tem um único responsável técnico, que conduz tudo do começo ao fim. Quando o projeto pede, trazemos especialistas parceiros, como designers e testadores, sempre sob a mesma coordenação.",
       "p2": "Isso mantém o custo justo para pequenos negócios e garante que quem conversou com você no começo é quem entrega no final.",
       "items": [
         "Um responsável técnico do início ao fim",
@@ -529,7 +529,7 @@
         }
       },
       "source": {
-        "label": "Como conheceu a Keelcode?",
+        "label": "Como conheceu a Logium?",
         "options": {
           "indicacao": "Indicação",
           "google": "Google",
@@ -570,10 +570,10 @@
   },
 
   "meta": {
-    "siteName": "Keelcode Tech",
+    "siteName": "Logium Tech",
     "home": {
-      "title": "Keelcode Tech — Software sob medida para empresas",
-      "description": "A Keelcode Tech projeta e desenvolve sites, landing pages e sistemas web com escopo claro, valor fechado e código entregue para você. Atendemos pequenos negócios no Brasil e empresas no exterior."
+      "title": "Logium Tech — Software sob medida para empresas",
+      "description": "A Logium Tech projeta e desenvolve sites, landing pages e sistemas web com escopo claro, valor fechado e código entregue para você. Atendemos pequenos negócios no Brasil e empresas no exterior."
     },
     "services": { "title": "Serviços" },
     "landing-pages": { "title": "Landing pages" },

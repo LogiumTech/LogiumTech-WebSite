@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Keelcode Tech",
-    short_name: "Keelcode",
+    name: "Logium Tech",
+    short_name: "Logium",
     description: "Sites, landing pages e sistemas sob medida para empresas no Brasil e no exterior.",
     lang: "pt-BR",
     start_url: "/",

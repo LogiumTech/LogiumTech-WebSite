@@ -2,7 +2,7 @@ import type { Locale } from "@/i18n/routing";
 
 /**
  * Dados de contato. Enquanto estiverem entre [colchetes], os links apontam para a página de contato.
- * Ao preencher, informe também o href (ex.: "mailto:contato@keelcode.com.br", "https://wa.me/5511900000000").
+ * Ao preencher, informe também o href (ex.: "mailto:contato@logiumtech.com", "https://wa.me/5511900000000").
  */
 type ContactItem = { label: string; href: string | null };
 

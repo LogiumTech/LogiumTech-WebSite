@@ -2,7 +2,7 @@
   "common": {
     "skip": "Skip to content",
     "homeSuffix": "home page",
-    "logoLabel": "Keelcode Tech, home page",
+    "logoLabel": "Logium Tech, home page",
     "nav": {
       "label": "Main",
       "services": "Services",
@@ -99,7 +99,7 @@
       "services": "Services",
       "company": "Company",
       "talk": "Get in touch",
-      "copyright": "© {year} Keelcode Tech · São Paulo, Brazil",
+      "copyright": "© {year} Logium Tech · São Paulo, Brazil",
       "languages": "Languages"
     },
     "notFound": {
@@ -112,7 +112,7 @@
     "hero": {
       "eyebrow": "Software studio · São Paulo",
       "title": "Custom software for companies that want to grow with confidence.",
-      "lead": "Keelcode Tech designs and builds websites, landing pages and web systems with a clear scope, a fixed price and code that's handed over to you. We work with small businesses in Brazil and companies abroad.",
+      "lead": "Logium Tech designs and builds websites, landing pages and web systems with a clear scope, a fixed price and code that's handed over to you. We work with small businesses in Brazil and companies abroad.",
       "secondary": "Explore services",
       "note": "Reply within {resp}."
     },
@@ -128,12 +128,12 @@
     "work": {
       "eyebrow": "Experience",
       "title": "Products in production, used every day",
-      "text": "Before Keelcode, the founder built these products as a full stack developer at Nexus Advanced Analytics.",
+      "text": "Before Logium, the founder built these products as a full stack developer at Nexus Advanced Analytics.",
       "all": "See all work"
     },
     "commitments": {
       "eyebrow": "Commitments",
-      "title": "What you can expect from Keelcode",
+      "title": "What you can expect from Logium",
       "items": [
         { "title": "Fixed price", "text": "The proposal price doesn't change mid-project, unless you ask for something new." },
         { "title": "The code is yours", "text": "Source code, domain, hosting and access are all in your name." },
@@ -382,7 +382,7 @@
     "hero": {
       "eyebrow": "Work",
       "title": "Experience with real products",
-      "lead": "Before Keelcode, the founder built these products as a full stack developer at Nexus Advanced Analytics. Keelcode's first client case studies will be added here as soon as they're published."
+      "lead": "Before Logium, the founder built these products as a full stack developer at Nexus Advanced Analytics. Logium's first client case studies will be added here as soon as they're published."
     },
     "listLabel": "List of projects",
     "stack": {
@@ -399,7 +399,7 @@
     "hero": {
       "eyebrow": "Case study · Web platform",
       "title": "GAUSS Capacity Planning",
-      "lead": "Capacity planning platform developed by Nexus Advanced Analytics. Keelcode's founder worked on the backend as a full stack developer.",
+      "lead": "Capacity planning platform developed by Nexus Advanced Analytics. Logium's founder worked on the backend as a full stack developer.",
       "primary": "View the product",
       "secondary": "All work"
     },
@@ -429,7 +429,7 @@
     },
     "learn": {
       "eyebrow": "Lessons learned",
-      "title": "What we bring to Keelcode projects",
+      "title": "What we bring to Logium projects",
       "text": "[Write 2 or 3 lessons from this project that you apply to your clients' systems: for example, validating data imported from spreadsheets and thinking about database integrity from the start.]"
     },
     "cta": {
@@ -440,9 +440,9 @@
 
   "about": {
     "hero": {
-      "eyebrow": "About Keelcode",
-      "title": "The keel is what keeps a boat steady and on course.",
-      "lead": "That's what we want to be for our clients: the solid technical foundation that lets you focus on your business. Keelcode Tech is a software studio from São Paulo that builds websites and custom systems for companies in Brazil and abroad.",
+      "eyebrow": "About Logium",
+      "title": "[meaning of the name Logium]",
+      "lead": "[meaning of the name Logium] Logium Tech is a software studio from São Paulo that builds websites and custom systems for companies in Brazil and abroad.",
       "primary": "Talk to us",
       "secondary": "See services"
     },
@@ -462,11 +462,11 @@
     },
     "purpose": {
       "eyebrow": "Purpose",
-      "title": "Why Keelcode exists",
+      "title": "Why Logium exists",
       "items": [
         { "title": "Mission", "text": "To bring small and mid-sized businesses the same technical care as large software products, with a clear scope, a fair price and code that lasts." },
         { "title": "Vision", "text": "To be the first choice for anyone who needs a trustworthy technical partner, in Brazil and beyond." },
-        { "title": "The name", "text": "A keel is the hidden part at the bottom of a boat that provides stability and direction. That's the role technology should play in your business." }
+        { "title": "The name", "text": "[meaning of the name Logium]" }
       ]
     },
     "values": {
@@ -482,7 +482,7 @@
     "model": {
       "eyebrow": "How we're set up",
       "title": "Lean by choice",
-      "p1": "Keelcode is a lean operation: each project has a single technical lead who runs everything from start to finish. When a project calls for it, we bring in partner specialists, such as designers and testers, always under the same coordination.",
+      "p1": "Logium is a lean operation: each project has a single technical lead who runs everything from start to finish. When a project calls for it, we bring in partner specialists, such as designers and testers, always under the same coordination.",
       "p2": "This keeps costs fair for small businesses and ensures that the person you talked to at the start is the one who delivers at the end.",
       "items": [
         "One technical lead from start to finish",
@@ -529,7 +529,7 @@
         }
       },
       "source": {
-        "label": "How did you hear about Keelcode?",
+        "label": "How did you hear about Logium?",
         "options": {
           "indicacao": "Referral",
           "google": "Google",
@@ -570,10 +570,10 @@
   },
 
   "meta": {
-    "siteName": "Keelcode Tech",
+    "siteName": "Logium Tech",
     "home": {
-      "title": "Keelcode Tech — Custom software for growing companies",
-      "description": "Keelcode Tech designs and builds websites, landing pages and web systems with a clear scope, a fixed price and code that's handed over to you. We work with small businesses in Brazil and companies abroad."
+      "title": "Logium Tech — Custom software for growing companies",
+      "description": "Logium Tech designs and builds websites, landing pages and web systems with a clear scope, a fixed price and code that's handed over to you. We work with small businesses in Brazil and companies abroad."
     },
     "services": { "title": "Services" },
     "landing-pages": { "title": "Landing pages" },

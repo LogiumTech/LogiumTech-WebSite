@@ -1,7 +1,7 @@
 import type { AppPathname } from "@/i18n/routing";
 
 /**
- * Projetos desenvolvidos pelo fundador na Nexus Advanced Analytics (experiência, não clientes da Keelcode).
+ * Projetos desenvolvidos pelo fundador na Nexus Advanced Analytics (experiência, não clientes da Logium).
  * Quando houver prints reais, preencha `image` com o caminho em /public e eles passam a usar next/image.
  */
 export type Project = {
