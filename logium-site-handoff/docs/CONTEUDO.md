@@ -599,7 +599,7 @@ Rota PT: `/contato` · Imagens: `referencias/imagens/09-*.jpg` · HTML: `referen
 
 ## Global — Header (todas as páginas)
 
-- Logo: símbolo + "Logium" / "TECH" → `/`. Usar `logo/logium-logo.svg` no claro e `logium-logo-fundo-escuro.svg` no escuro, ou o componente <Logo/>.
+- Logo: símbolo + "Logium" / "TECH" → `/`. Usar `logo/logium-logo.svg` no claro e `logo/logium-logo-dark.svg` no escuro, ou o componente <Logo/>.
 - Menu desktop: Serviços (dropdown: Landing pages, Sites institucionais, Sistemas sob medida) · Projetos · Sobre · Contato.
 - Botão de tema: ícone de lua no claro e de sol no escuro. aria-label "Usar tema escuro" / "Usar tema claro", com aria-pressed.
 - Seletor de idioma: PT | EN, com o idioma ativo preenchido.

@@ -41,7 +41,7 @@ Requisitos: Node 20 ou mais novo.
 | Chips de tecnologia da Início e de Projetos | `content/stack.ts` |
 | Rotas PT/EN | `i18n/routing.ts` (`pathnames`) |
 | Cores, fontes e raios | `app/globals.css` (tokens do tema claro e escuro) |
-| Logo, favicons e imagem OG | `public/` (copiados de `logium-site-handoff/logo/`) |
+| Logo, favicons, ícones e imagem OG | Gere de novo com `python scripts/logo/generate.py` e `node scripts/logo/render.mjs` (saída em `logium-site-handoff/logo/` e `public/`) |
 
 ### Placeholders que continuam visíveis entre [colchetes]
 
@@ -60,7 +60,7 @@ app/sitemap.ts robots.ts manifest.ts
 components/layout/       Header, ServicesDropdown, MobileMenu, ThemeToggle, LocaleSwitch, Footer, SkipLink
 components/ui/           Button, ArrowLink, Eyebrow, SectionHeading, Section, Card, IconTile, Checklist, Steps,
                          Faq, Chips, ImagePlaceholder, Breadcrumb, PageHero, CtaBand
-components/brand/        Logo, LogoMark
+components/brand/        Logo (símbolo "Órbita" + wordmark em curvas), logo-paths.ts (gerado)
 components/visuals/      DashboardMockup, WireframeLanding, WireframeSite
 components/sections/     ServicesGrid, ProjectRows, CommitmentsGrid, ComparisonTable, ContactForm
 content/                 dados tipados (serviços, projetos, prazos, contato, stack)

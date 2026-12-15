@@ -48,12 +48,12 @@ components/
   layout/Header.tsx  MobileMenu.tsx  ServicesDropdown.tsx  ThemeToggle.tsx  LocaleSwitch.tsx  Footer.tsx  SkipLink.tsx
   ui/Button.tsx  ArrowLink.tsx  Eyebrow.tsx  SectionHeading.tsx  Section.tsx  Card.tsx  IconTile.tsx  Checklist.tsx
      Steps.tsx  Faq.tsx  Chips.tsx  ImagePlaceholder.tsx  Breadcrumb.tsx  CtaBand.tsx  PageHero.tsx
-  brand/Logo.tsx  LogoMark.tsx
+  brand/Logo.tsx  logo-paths.ts
   visuals/DashboardMockup.tsx  WireframeLanding.tsx  WireframeSite.tsx
   sections/ServicesGrid.tsx  ProjectRows.tsx  CommitmentsGrid.tsx  ComparisonTable.tsx  ContactForm.tsx
 content/              # dados tipados: services.ts, projects.ts, process.ts, commitments.ts, faq.ts
 messages/pt.json  messages/en.json
-public/  favicon.ico, favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.png, og-image.png, logo/*.svg
+public/  favicon.ico, favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.png, icon-maskable-512.png, og-image.png, logo/*.svg
 ```
 
 ## Componentes: especificação
@@ -65,12 +65,17 @@ public/  favicon.ico, favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.
 - **<1024px:** logo + botão de tema + botão "Menu" (44×44, ícone Menu). O menu abre um painel em tela cheia ou drawer com os links, os serviços, o idioma e "Pedir orçamento". Prenda o foco dentro do painel, feche com Esc e use `aria-expanded` no botão.
 - O conteúdo quebra linha (`flex-wrap`) para nunca gerar rolagem lateral.
 
-### Logo
-- `LogoMark`: SVG inline, `viewBox 0 0 64 64`.
-  - Barra: `<rect x="10" y="8" width="9" height="48" rx="4.5">` com fill --heading.
-  - Chevron: `<path d="M50 12 L27 32 L50 52">` com stroke-width 9, pontas e cantos arredondados, stroke primary no claro e #2DD4BF no escuro.
-- `Logo`: LogoMark de 30px + "Logium" (Space Grotesk 700, 20px, tracking -0.03em, --heading) e "TECH" embaixo (Inter 600, 8px, tracking 0.42em, --mut).
-- Versões estáticas prontas em `logo/`.
+### Logo ("Órbita")
+Um L com uma órbita aberta e um elétron, referência ao "-ium" de elemento químico. Não redesenhe: use os SVGs abaixo (viewBox 0 0 64 64).
+- **Símbolo completo** (de 40px para cima):
+  - Órbita: `<path d="M4 36 C4 16 28 2 48 9">`, stroke ACENTO, largura 3, pontas arredondadas.
+  - L: `<path d="M24 20 V48 H44">`, stroke BARRA, largura 9, pontas e cantos arredondados.
+  - Elétron: `<circle cx="54" cy="12" r="5.5">`, fill ACENTO.
+- **Símbolo simplificado** (32px ou menos: favicon, ícone de app, avatar): `<path d="M18 10 V48 H42">` (largura 10, BARRA) + `<circle cx="47" cy="16" r="8">` (ACENTO).
+- **Cores:** fundo claro → BARRA #0B1F22 e ACENTO #0F766E; fundo escuro (#071416, rodapé) → #F1F5F9 e #2DD4BF; verde-petróleo (#0F766E) → branco e branco. No site, BARRA = --heading e ACENTO = --acct.
+- **Logo completo:** símbolo + wordmark, alinhados pelo centro visual do símbolo, com 16px entre eles na escala de um símbolo de 60px. "Logium" em Space Grotesk 700, 34px, tracking -0.02em, cor BARRA; "TECH" em Inter 600, 11px, tracking 0.34em, cor ACENTO, 5px abaixo de "Logium".
+- **No site:** header com o logo completo de 40px no desktop e 32px no mobile (símbolo simplificado); rodapé com a versão escura de 40px. Componente `components/brand/Logo.tsx`, com os contornos do wordmark em `logo-paths.ts`.
+- Arquivos prontos em `logo/` (SVG) e `logo/png/` (ícones, favicons e OG), gerados por `scripts/logo/generate.py` e `scripts/logo/render.mjs`.
 
 ### PageHero (páginas internas)
 - Fundo --surf e borda inferior --line.

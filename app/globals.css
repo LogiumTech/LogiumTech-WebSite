@@ -79,6 +79,7 @@
   --color-primary-light: #2DD4BF;
   --color-footer: #061416;
   /* Texto e linhas sobre fundos escuros fixos (faixa CTA e rodapé) */
+  --color-on-dark-heading: #F1F5F9;
   --color-on-dark: #CBD5E1;
   --color-on-dark-mut: #94A3B8;
   --color-on-dark-line: #16302F;

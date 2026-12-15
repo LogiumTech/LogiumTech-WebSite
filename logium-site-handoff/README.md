@@ -18,8 +18,8 @@ Tudo o que o Claude Code precisa para construir o site exatamente como foi desen
 | `docs/CHECKLIST.md` | Critérios de aceite (design, tema, idiomas, responsivo, acessibilidade, qualidade) |
 | `referencias/imagens/` | 36 imagens das 9 páginas em desktop/mobile e claro/escuro |
 | `referencias/html/` | As páginas em HTML estático. Abra o `index.html` no navegador |
-| `logo/` | Logo em SVG (símbolo, completo, fundo claro/escuro, app icon, favicon) |
-| `logo/png/` | Logo em PNG @2x, favicons 16/32/48, apple-touch-icon, ícones 192/512 e og-image 1200×630 |
+| `logo/` | Logo "Órbita" em SVG (símbolo completo e simplificado, logo completo com wordmark em curvas, claro/escuro), favicon.svg e favicon.ico |
+| `logo/png/` | Logo em PNG @2x, favicons 16/32/48, apple-touch-icon, ícones 192/512 (e maskable) e og-image 1200×630 |
 
 ## Páginas
 1. Início
