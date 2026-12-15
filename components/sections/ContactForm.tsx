@@ -231,7 +231,7 @@ export function ContactForm() {
           type="submit"
           disabled={pending}
           aria-disabled={pending}
-          className="min-h-12 cursor-pointer rounded-[10px] border-0 bg-primary px-7 font-sans text-base font-semibold text-white transition-colors hover:bg-primary-hover disabled:cursor-wait disabled:opacity-80"
+          className="min-h-12 cursor-pointer rounded-[10px] border-0 bg-primary px-7 font-sans text-base font-semibold text-white transition-[background-color,transform] duration-200 ease-out hover:bg-primary-hover motion-safe:hover:-translate-y-px motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] disabled:cursor-wait disabled:opacity-80"
         >
           {pending ? t("sending") : t("submit")}
         </button>

@@ -6,7 +6,7 @@ type Variant = "primary" | "secondary" | "onBand";
 
 const base =
   // 48px de área interna + 1px de borda em cima e embaixo, como no design.
-  "inline-flex min-h-[50px] items-center gap-2 rounded-[10px] border px-6 text-base font-semibold no-underline transition-colors";
+  "inline-flex min-h-[50px] items-center gap-2 rounded-[10px] border px-6 text-base font-semibold no-underline transition-[color,background-color,border-color,transform] duration-200 ease-out motion-safe:hover:-translate-y-px motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98]";
 
 const variants: Record<Variant, string> = {
   primary: "border-primary bg-primary text-white hover:border-primary-hover hover:bg-primary-hover",

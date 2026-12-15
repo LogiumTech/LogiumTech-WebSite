@@ -1,8 +1,9 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
-import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { Logo } from "@/components/brand/Logo";
 import { services } from "@/content/services";
@@ -18,6 +19,9 @@ export function MobileMenu() {
   const t = useTranslations("common");
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const reduce = useReducedMotion();
+  // O portal só existe no cliente (document.body)
+  const mounted = useSyncExternalStore(() => () => {}, () => true, () => false);
   const panelId = useId();
   const triggerRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -97,9 +101,17 @@ export function MobileMenu() {
         <Menu size={20} strokeWidth={1.8} aria-hidden="true" />
       </button>
 
-      {open
+      {mounted
         ? createPortal(
-            <div
+            <AnimatePresence>
+            {open ? (
+            <motion.div
+              key="panel"
+              initial={reduce ? false : { opacity: 0, scale: 0.98 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={reduce ? { opacity: 0, transition: { duration: 0 } } : { opacity: 0, scale: 0.98 }}
+              transition={{ duration: 0.18, ease: [0, 0, 0.2, 1] }}
+              style={{ transformOrigin: "top right" }}
               ref={panelRef}
               id={panelId}
               role="dialog"
@@ -164,7 +176,9 @@ export function MobileMenu() {
                   </Link>
                 </div>
               </nav>
-            </div>,
+            </motion.div>
+            ) : null}
+            </AnimatePresence>,
             document.body,
           )
         : null}

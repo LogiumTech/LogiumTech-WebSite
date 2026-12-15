@@ -126,7 +126,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-[id] { scroll-margin-top: 24px; }
+/* Espaço para o cabeçalho fixo ao pular para uma âncora */
+[id] { scroll-margin-top: 88px; }
 
 :where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
   outline: 3px solid var(--focus);
@@ -135,7 +136,8 @@ body {
 
 summary { list-style: none; cursor: pointer; }
 summary::-webkit-details-marker { display: none; }
-details[open] .faq-plus { transform: rotate(45deg); }
+/* Sem JS (antes da hidratação) o "+" gira pelo atributo open; depois, pelo estado do componente. */
+details[open]:not([data-hydrated]) .faq-plus { transform: rotate(45deg); }
 
 /* Links de texto: hover reforça a cor do título (igual à referência) */
 .link-hover:hover { color: var(--heading); }
@@ -160,3 +162,87 @@ details[open] .faq-plus { transform: rotate(45deg); }
   mask-image: radial-gradient(ellipse 80% 90% at 70% 0%, #000 30%, transparent 85%);
   opacity: 0.9;
 }
+
+/* ------------------------------------------------------------------
+   Animações
+   html.motion-ok é aplicada no <head> antes do primeiro paint, só com JS
+   ativo e sem prefers-reduced-motion. Sem ela, tudo aparece direto.
+   Só transform e opacity são animados (exceto a altura do FAQ).
+   ------------------------------------------------------------------ */
+
+/* Entrada no scroll: fade + 16px, 450ms, uma vez (ver RevealObserver). */
+.motion-ok [data-reveal] {
+  transition:
+    opacity 450ms cubic-bezier(0, 0, 0.2, 1),
+    transform 450ms cubic-bezier(0, 0, 0.2, 1);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+.motion-ok [data-reveal]:not(.is-in) {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+/* Hero ao carregar: H1 e lead só com um leve deslocamento (nunca invisíveis: um dos dois é o
+   elemento de LCP); botões e mockup entram com fade, em sequência (termina em 700ms). */
+@keyframes hero-rise {
+  from { transform: translateY(8px); }
+  to { transform: none; }
+}
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+.motion-ok .hero-title { animation: hero-rise 400ms cubic-bezier(0, 0, 0.2, 1) both; }
+.motion-ok .hero-step-1 { animation: hero-rise 400ms cubic-bezier(0, 0, 0.2, 1) 100ms both; }
+.motion-ok .hero-step-2 { animation: hero-in 400ms cubic-bezier(0, 0, 0.2, 1) 200ms both; }
+.motion-ok .hero-step-3 { animation: hero-in 400ms cubic-bezier(0, 0, 0.2, 1) 300ms both; }
+
+/* Logo: o elétron percorre a órbita uma vez ao carregar (600ms, ease-out já embutido nos quadros). */
+@keyframes logo-electron {
+  0% { transform: translate(-50px, 24px); }
+  8.3% { transform: translate(-48.4px, 15.25px); }
+  16.7% { transform: translate(-44.29px, 8.04px); }
+  25% { transform: translate(-38.73px, 2.58px); }
+  33.3% { transform: translate(-32.5px, -1.24px); }
+  41.7% { transform: translate(-26.14px, -3.6px); }
+  50% { transform: translate(-20.01px, -4.69px); }
+  58.3% { transform: translate(-14.39px, -4.73px); }
+  66.7% { transform: translate(-9.51px, -4.01px); }
+  75% { transform: translate(-5.55px, -2.77px); }
+  83.3% { transform: translate(-2.64px, -1.32px); }
+  91.7% { transform: translate(-0.71px, -0.36px); }
+  100% { transform: none; }
+}
+.motion-ok .logo-animate .logo-electron { animation: logo-electron 600ms linear 150ms both; }
+
+/* Mockup: barras crescem (scaleX), números e digitação controlados por DashboardMockupMotion. */
+.motion-ok .mock-bar { transform: scaleX(0); transform-origin: left center; }
+.motion-ok .mock-run .mock-bar {
+  transform: none;
+  transition: transform 700ms cubic-bezier(0, 0, 0.2, 1);
+  transition-delay: calc(var(--i, 0) * 120ms);
+}
+.motion-ok .mock-pending .mock-num,
+.motion-ok .mock-pending .type-char,
+.motion-ok .mock-pending .type-caret { opacity: 0; }
+@keyframes caret-blink { 50% { opacity: 0; } }
+.type-caret {
+  display: inline-block;
+  width: 0;
+  position: relative;
+}
+.type-caret::after {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: -0.05em;
+  width: 2px;
+  height: 1.1em;
+  background: currentColor;
+}
+.motion-ok .type-caret::after { animation: caret-blink 1s step-end infinite; }
+
+/* Ícones de seta: andam 3px para a direita no hover do link/botão. */
+.motion-ok .arrow-nudge { transition: transform 200ms cubic-bezier(0, 0, 0.2, 1); }
+.motion-ok :is(a, button):hover .arrow-nudge,
+.motion-ok .group:hover .arrow-nudge { transform: translateX(3px); }

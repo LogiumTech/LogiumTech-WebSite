@@ -139,7 +139,7 @@ const browser = await chromium.launch();
   }
   if (escaped) fail("foco escapou do menu mobile");
   await page.keyboard.press("Escape");
-  await page.waitForTimeout(100);
+  await page.waitForTimeout(400); // animação de saída de 180ms
   const open = await dialog.count();
   const focusBack = await page.evaluate(() => document.activeElement?.getAttribute("aria-label"));
   if (open || focusBack !== "Abrir menu") fail(`Esc no menu: aberto=${open} foco=${focusBack}`);

@@ -56,7 +56,11 @@ export default async function ServicesPage({ params }: Props) {
         }
       />
 
-      <Section divider={false} label={t("listLabel")}>
+      <Section divider={false} labelledBy="h-list">
+        {/* Título só para leitores de tela: mantém a ordem H1 → H2 → H3 */}
+        <h2 id="h-list" className="sr-only">
+          {t("listLabel")}
+        </h2>
         <ServicesGrid />
       </Section>
 

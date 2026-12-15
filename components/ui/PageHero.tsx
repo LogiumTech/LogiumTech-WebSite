@@ -32,15 +32,15 @@ export function PageHero({
             <Eyebrow>{eyebrow}</Eyebrow>
             <h1
               id="page-title"
-              className="m-0 max-w-[820px] font-display text-[34px] font-bold leading-[1.04] tracking-[-0.035em] text-heading lg:text-[54px]"
+              className="hero-title m-0 max-w-[820px] font-display text-[34px] font-bold leading-[1.04] tracking-[-0.035em] text-heading lg:text-[54px]"
             >
               {title}
             </h1>
-            <p className="m-0 max-w-[640px] text-[17px] leading-[1.65] text-mut lg:text-[19px]">{lead}</p>
+            <p className="hero-step-1 m-0 max-w-[640px] text-[17px] leading-[1.65] text-mut lg:text-[19px]">{lead}</p>
             {/* Sem botões, a linha continua ocupando o espaço (como no design). */}
-            <div className="flex flex-wrap gap-3 pt-1">{actions}</div>
+            <div className="hero-step-2 flex flex-wrap gap-3 pt-1">{actions}</div>
           </div>
-          {visual ? <div className="min-w-0 flex-[1_1_380px]">{visual}</div> : null}
+          {visual ? <div className="hero-step-3 min-w-0 flex-[1_1_380px]">{visual}</div> : null}
         </div>
       </div>
     </section>

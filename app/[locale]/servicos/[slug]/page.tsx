@@ -1,5 +1,6 @@
 import { Clock, Handshake, Layers, Target } from "lucide-react";
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { Button } from "@/components/ui/Button";
@@ -97,7 +98,7 @@ export default async function ServicePage({ params }: Props) {
 
       {isSystems ? (
         <section aria-label={t("mockupLabel")} className="bg-surf">
-          <div className="mx-auto max-w-[1200px] px-6 pb-20 pt-2">
+          <div className="hero-step-3 mx-auto max-w-[1200px] px-6 pb-20 pt-2">
             <DashboardMockup />
           </div>
         </section>
@@ -106,8 +107,8 @@ export default async function ServicePage({ params }: Props) {
       <Section divider={isSystems} labelledBy="h-who">
         <SectionHeading id="h-who" eyebrow={t("who.eyebrow")} title={t("who.title")} />
         <ul className="m-0 grid list-none grid-cols-1 gap-6 p-0 lg:grid-cols-3">
-          {who.map((item) => (
-            <li key={item.title} className="flex">
+          {who.map((item, i) => (
+            <li key={item.title} data-reveal style={{ "--i": i } as CSSProperties} className="flex">
               <Card size="sm" className="w-full">
                 <h3 className="m-0 font-display text-[19px] font-bold tracking-[-0.015em] text-heading">{item.title}</h3>
                 <p className="m-0 text-[15px] leading-[1.6] text-mut">{item.text}</p>
@@ -134,8 +135,8 @@ export default async function ServicePage({ params }: Props) {
       <Section bg="surf" labelledBy="h-pricing">
         <SectionHeading id="h-pricing" eyebrow={t("pricing.eyebrow")} title={t("pricing.title")} />
         <ul className="m-0 grid list-none grid-cols-1 gap-6 p-0 lg:grid-cols-3">
-          {pricing.map(({ icon, label, value }) => (
-            <li key={label} className="flex">
+          {pricing.map(({ icon, label, value }, i) => (
+            <li key={label} data-reveal style={{ "--i": i } as CSSProperties} className="flex">
               <Card size="sm" className="w-full">
                 <div className="flex items-center gap-3">
                   <IconTile icon={icon} />

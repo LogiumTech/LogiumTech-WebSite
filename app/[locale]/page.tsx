@@ -58,15 +58,15 @@ export default async function HomePage({ params }: Props) {
           <Eyebrow>{t("hero.eyebrow")}</Eyebrow>
           <h1
             id="page-title"
-            className="m-0 max-w-[960px] font-display text-[38px] font-bold leading-[1.02] tracking-[-0.04em] text-heading lg:text-[64px]"
+            className="hero-title m-0 max-w-[960px] font-display text-[38px] font-bold leading-[1.02] tracking-[-0.04em] text-heading lg:text-[64px]"
           >
             {t("hero.title")}
           </h1>
           <div className="flex flex-wrap items-end justify-between gap-8">
-            <p className="m-0 min-w-0 max-w-[620px] flex-[1_1_420px] text-[17px] leading-[1.6] text-mut lg:text-[19px]">
+            <p className="hero-step-1 m-0 min-w-0 max-w-[620px] flex-[1_1_420px] text-[17px] leading-[1.6] text-mut lg:text-[19px]">
               {t("hero.lead")}
             </p>
-            <div className="flex flex-col gap-2.5">
+            <div className="hero-step-2 flex flex-col gap-2.5">
               <div className="flex flex-wrap gap-3">
                 <Button href="/contato">{tc("cta.quote")}</Button>
                 <Button href="/servicos" variant="secondary">
@@ -79,7 +79,7 @@ export default async function HomePage({ params }: Props) {
         </div>
         </div>
         <div className="border-y border-line bg-surf">
-          <div className="mx-auto max-w-[1200px] px-6 py-14">
+          <div className="hero-step-3 mx-auto max-w-[1200px] px-6 py-14">
             <DashboardMockup />
           </div>
         </div>

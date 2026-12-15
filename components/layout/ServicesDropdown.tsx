@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronDown } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { services } from "@/content/services";
@@ -15,6 +16,7 @@ export function ServicesDropdown() {
   const t = useTranslations("common");
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const reduce = useReducedMotion();
   const id = useId();
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -97,11 +99,18 @@ export function ServicesDropdown() {
           className={cn("text-mut transition-transform motion-reduce:transition-none", open && "rotate-180")}
         />
       </button>
-      <ul
+      <AnimatePresence>
+      {open ? (
+      <motion.ul
+        key="menu"
         id={id}
-        hidden={!open}
         onKeyDown={onMenuKey}
-        className="absolute left-1/2 top-full z-50 m-0 mt-2 w-[280px] -translate-x-1/2 list-none rounded-[14px] border border-line bg-bg p-2 shadow-[0_16px_40px_var(--shadow)]"
+        initial={reduce ? false : { opacity: 0, scale: 0.98 }}
+        animate={{ opacity: 1, scale: 1 }}
+        exit={reduce ? { opacity: 0, transition: { duration: 0 } } : { opacity: 0, scale: 0.98 }}
+        transition={{ duration: 0.18, ease: [0, 0, 0.2, 1] }}
+        style={{ x: "-50%", transformOrigin: "top center" }}
+        className="absolute left-1/2 top-full z-50 m-0 mt-2 w-[280px] list-none rounded-[14px] border border-line bg-bg p-2 shadow-[0_16px_40px_var(--shadow)]"
       >
         {services.map((s, i) => {
           const Icon = s.icon;
@@ -122,7 +131,9 @@ export function ServicesDropdown() {
             </li>
           );
         })}
-      </ul>
+      </motion.ul>
+      ) : null}
+      </AnimatePresence>
     </div>
   );
 }

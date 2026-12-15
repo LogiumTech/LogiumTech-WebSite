@@ -18,7 +18,7 @@ export function SectionHeading({
   text?: ReactNode;
 }) {
   return (
-    <div className="flex max-w-[700px] flex-col gap-[14px]">
+    <div data-reveal className="flex max-w-[700px] flex-col gap-[14px]">
       {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
       <h2 id={id} className={h2Class}>
         {title}

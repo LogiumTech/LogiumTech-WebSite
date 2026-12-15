@@ -1,5 +1,6 @@
 import { Clock, Mail, MessageCircle } from "lucide-react";
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import { setRequestLocale } from "next-intl/server";
 import { ContactForm } from "@/components/sections/ContactForm";
 import { PageHero } from "@/components/ui/PageHero";
@@ -50,8 +51,10 @@ export default async function ContactPage({ params }: Props) {
 
       <Section divider={false} label={t("sectionLabel")}>
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-          <ContactForm />
-          <aside aria-labelledby="h-next" className="flex flex-col gap-8">
+          <div data-reveal className="min-w-0">
+            <ContactForm />
+          </div>
+          <aside data-reveal style={{ "--i": 1 } as CSSProperties} aria-labelledby="h-next" className="flex flex-col gap-8">
             <div className="flex flex-col gap-2">
               <h2 id="h-next" className="m-0 font-display text-2xl font-bold text-heading">
                 {t("next.title")}

@@ -101,3 +101,18 @@ Regras:
 - Ícones da biblioteca **lucide-react**, com traço 1.8 (tabela em `ESTRUTURA.md`). Sem emoji.
 - Visual principal: o **mockup do painel de barbearia** (componente `DashboardMockup`), sempre com a legenda "// Exemplo: …".
 - Nada de ilustrações abstratas, blobs ou fotos de banco de imagens.
+
+## Movimento
+Discreto e profissional (referência: Linear, Vercel, Stripe). Só `transform` e `opacity` (a única exceção é a altura do FAQ). Sem parallax, sem scroll-jacking, sem carrossel e sem loop infinito (exceto o cursor piscando no mockup).
+- **Liga/desliga:** um script no `<head>` aplica `html.motion-ok` antes do primeiro paint, só com JS e sem `prefers-reduced-motion`. Sem essa classe, tudo aparece direto, no estado final.
+- **Entrada no scroll:** fade + 16px, 450ms, ease-out, uma vez (`data-reveal` + `RevealObserver`). Listas de cards com stagger de 70ms (`--i`).
+- **Hero:** H1 e lead só sobem 8px (nunca começam invisíveis, por causa do LCP); botões e mockup entram com fade, em sequência, até 700ms.
+- **Logo:** o elétron percorre a órbita uma vez ao carregar (600ms, ease-out). No mobile, com o símbolo simplificado, não há órbita.
+- **Mockup:** barras crescem (scaleX), percentuais contam de 0 até o valor e a legenda "// Exemplo…" é digitada com cursor piscando. Roda uma vez, quando entra na tela.
+- **Header:** fixo no topo. Ao rolar, ganha fundo --bg e borda --line e encolhe de 73 para 64px (camada de fundo com scaleY e conteúdo subindo 4,5px), em 200ms.
+- **Botões:** sobem 1px no hover; no clique, scale 0.98. Setas andam 3px para a direita.
+- **Cards:** sobem 2px e a borda vai para --acct (200ms).
+- **Menus (Serviços e mobile):** fade + scale de 0.98 para 1 (180ms).
+- **FAQ:** abre e fecha com altura animada (260ms).
+- **Etapas:** uma linha vertical em --acct liga as etapas e se desenha conforme a página rola.
+- **Botão de tema:** o ícone de sol/lua gira ao trocar.

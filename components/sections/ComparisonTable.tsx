@@ -10,6 +10,7 @@ export function ComparisonTable({
   return (
     // tabIndex permite rolar a tabela pelo teclado quando ela é mais larga que a tela.
     <div
+      data-reveal
       className="overflow-x-auto rounded-[14px] border border-line bg-bg"
       tabIndex={0}
       role="region"

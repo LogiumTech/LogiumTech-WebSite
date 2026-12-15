@@ -4,6 +4,7 @@ import { cn } from "@/lib/cn";
 export function Checklist({ items, single = false }: { items: string[]; single?: boolean }) {
   return (
     <ul
+      data-reveal
       className={cn(
         "m-0 grid list-none gap-x-10 gap-y-4 p-0",
         single ? "grid-cols-1" : "grid-cols-[repeat(auto-fit,minmax(240px,1fr))]",

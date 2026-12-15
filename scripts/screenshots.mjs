@@ -39,6 +39,15 @@ for (const [vpName, width, height] of viewports) {
       if (filter && !name.includes(filter)) continue;
       await page.goto(BASE + path, { waitUntil: "networkidle" });
       await page.evaluate(() => document.fonts.ready);
+      // Rola até o fim para disparar as entradas no scroll e volta ao topo
+      await page.evaluate(async () => {
+        for (let y = 0; y < document.documentElement.scrollHeight; y += 400) {
+          scrollTo({ top: y, behavior: "instant" });
+          await new Promise((r) => setTimeout(r, 80));
+        }
+        scrollTo({ top: 0, behavior: "instant" });
+      });
+      await page.waitForTimeout(1600);
       const file = `${OUT}/${name}--${vpName}-${themeName}.png`;
       await page.screenshot({ path: file, fullPage: true });
       const h = await page.evaluate(() => document.documentElement.scrollHeight);

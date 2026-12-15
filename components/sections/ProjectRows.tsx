@@ -18,6 +18,7 @@ export async function ProjectRows({ homeOnly = false }: { homeOnly?: boolean }) 
         return (
           <article
             key={p.key}
+            data-reveal
             aria-labelledby={`project-${p.key}`}
             className={cn(
               "grid grid-cols-1 items-center gap-10 py-9 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]",

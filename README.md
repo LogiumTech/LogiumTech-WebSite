@@ -83,6 +83,8 @@ node scripts/sections.mjs Home / 1440        # altura de cada seção x HTML de 
 node scripts/checks.mjs                      # rolagem lateral, tema, idiomas, teclado, alvos de toque, formulário
 node scripts/a11y.mjs                        # axe WCAG 2.1 AA (inclui contraste) nos dois temas
 node scripts/copy-check.mjs                  # textos do CONTEUDO.md presentes nas páginas
+node scripts/motion-check.mjs                # com movimento reduzido e sem JS, nada fica escondido
+node scripts/record-home.mjs claro 1440      # vídeo (WebM) da Início rolando → screenshots/video/
 ```
 
 Os scripts usam o Playwright (`npx playwright install chromium` na primeira vez).

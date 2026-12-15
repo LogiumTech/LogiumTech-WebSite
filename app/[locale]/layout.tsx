@@ -8,6 +8,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
+import { RevealObserver } from "@/components/motion/RevealObserver";
 import { htmlLang, routing, type Locale } from "@/i18n/routing";
 import { getT } from "@/lib/i18n";
 import { absoluteUrl, siteUrl } from "@/lib/site";
@@ -89,6 +90,15 @@ export default async function LocaleLayout({
       suppressHydrationWarning
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
+      <head>
+        {/* Liga as animações antes do primeiro paint, só com JS e sem prefers-reduced-motion. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion-ok')}catch(e){}",
+          }}
+        />
+      </head>
       <body className="bg-bg text-ink">
         <ThemeProvider>
           <NextIntlClientProvider locale={locale} messages={clientMessages}>
@@ -98,6 +108,7 @@ export default async function LocaleLayout({
               {children}
             </main>
             <Footer />
+            <RevealObserver />
           </NextIntlClientProvider>
         </ThemeProvider>
         <script

@@ -1,6 +1,6 @@
 export function Chips({ items }: { items: string[] }) {
   return (
-    <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
+    <ul data-reveal className="m-0 flex list-none flex-wrap gap-2 p-0">
       {items.map((item) => (
         <li
           key={item}

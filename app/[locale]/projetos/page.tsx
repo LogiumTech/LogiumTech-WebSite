@@ -42,7 +42,11 @@ export default async function ProjectsPage({ params }: Props) {
         actions={<Button href="/contato">{tc("cta.quote")}</Button>}
       />
 
-      <Section divider={false} label={t("listLabel")} innerClassName="gap-0">
+      <Section divider={false} labelledBy="h-list" innerClassName="gap-0">
+        {/* Título só para leitores de tela: mantém a ordem H1 → H2 → H3 */}
+        <h2 id="h-list" className="sr-only">
+          {t("listLabel")}
+        </h2>
         <ProjectRows />
       </Section>
 

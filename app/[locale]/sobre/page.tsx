@@ -1,5 +1,6 @@
 import { Eye, Handshake, Layers, Target } from "lucide-react";
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import { setRequestLocale } from "next-intl/server";
 import { CommitmentsGrid } from "@/components/sections/CommitmentsGrid";
 import { Button } from "@/components/ui/Button";
@@ -78,7 +79,7 @@ export default async function AboutPage({ params }: Props) {
             <p className={`${bodyClass} max-w-[600px]`}>{t("who.p1")}</p>
             <p className={`${bodyClass} max-w-[600px]`}>{t("who.p2")}</p>
           </div>
-          <dl className="m-0 grid grid-cols-1 gap-x-8 border-b border-line lg:grid-cols-2">
+          <dl data-reveal className="m-0 grid grid-cols-1 gap-x-8 border-b border-line lg:grid-cols-2">
             {facts.map((f) => (
               <div key={f.label} className="flex flex-col gap-1.5 border-t border-line py-[18px]">
                 <dt className="text-[13px] font-semibold uppercase tracking-[0.06em] text-mut">{f.label}</dt>
@@ -92,8 +93,8 @@ export default async function AboutPage({ params }: Props) {
       <Section bg="surf" labelledBy="h-purpose">
         <SectionHeading id="h-purpose" eyebrow={t("purpose.eyebrow")} title={t("purpose.title")} />
         <ul className="m-0 grid list-none grid-cols-1 gap-6 p-0 lg:grid-cols-3">
-          {purpose.map(({ icon, title, text }) => (
-            <li key={title} className="flex">
+          {purpose.map(({ icon, title, text }, i) => (
+            <li key={title} data-reveal style={{ "--i": i } as CSSProperties} className="flex">
               <Card className="w-full">
                 <IconTile icon={icon} />
                 <h3 className="m-0 font-display text-[22px] font-bold tracking-[-0.015em] text-heading">{title}</h3>
