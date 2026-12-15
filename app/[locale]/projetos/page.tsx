@@ -47,7 +47,7 @@ export default async function ProjectsPage({ params }: Props) {
         <h2 id="h-list" className="sr-only">
           {t("listLabel")}
         </h2>
-        <ProjectRows />
+        <ProjectRows eagerFirst />
       </Section>
 
       <Section bg="surf" labelledBy="h-stack">

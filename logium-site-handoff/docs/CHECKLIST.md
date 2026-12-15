@@ -42,7 +42,5 @@ O site só está pronto quando todos os itens abaixo estiverem marcados.
 - [ ] O README do projeto explica como rodar, onde editar textos, prazos e placeholders, e como fazer deploy na Vercel.
 
 ## Placeholders a preencher depois (manter visíveis entre colchetes)
-- [contato@seudominio.com], [WhatsApp com DDD], [LinkedIn], [horário de atendimento]
-- [Print do GAUSS Capacity Planning], [Print da Gauss Academy], [Print do site da Nexus], [Print principal do GAUSS Capacity Planning]
-- Case GCP: parágrafo de contexto e parágrafo de aprendizados
+- [WhatsApp com DDD], [LinkedIn], [horário de atendimento]
 - Domínio final (para sitemap, canonical e OG)

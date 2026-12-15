@@ -14,6 +14,8 @@ for (const [name, opts] of [["movimento reduzido", { reducedMotion: "reduce" }],
       [...document.querySelectorAll("main *")]
         .filter((el) => {
           const cs = getComputedStyle(el);
+          // Ignora elementos decorativos (aria-hidden), como o aviso que só aparece durante o loop da demo
+          if (el.closest("[aria-hidden=true]")) return false;
           return el.getClientRects().length && (parseFloat(cs.opacity) < 1 || (cs.transform !== "none" && !el.closest("[aria-hidden=true]") && !/matrix\(1, 0, 0, 1, 0, 0\)/.test(cs.transform) && el.matches("[data-reveal],.hero-title,[class*=hero-step],.mock-bar")));
         })
         .map((el) => el.className.toString().slice(0, 60)),

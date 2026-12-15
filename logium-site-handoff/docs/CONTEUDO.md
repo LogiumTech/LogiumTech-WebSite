@@ -16,8 +16,8 @@ Rota PT: `/` · Imagens: `referencias/imagens/01-*.jpg` · HTML: `referencias/ht
 - **Botão principal:** Pedir orçamento → /contato
 - **Botão secundário:** Conhecer serviços → /servicos
 - **Texto curto:** Resposta em até 1 dia útil.
-- **Visual:** mockup "Exemplo: sistema de gestão para barbearia" → componente <DashboardMockup/> (ver imagens de referência)
-- **Legenda:** // Exemplo: sistema de gestão para barbearia
+- **Visual:** demo animada em loop "Exemplo: painel de pedidos de um negócio de serviços" → componente <DashboardDemo/> (ver ESTRUTURA.md)
+- **Legenda:** // Exemplo: painel de pedidos de um negócio de serviços
 
 ### Seção 2 — Três formas de colocar o seu negócio para funcionar online · fundo: --bg
 
@@ -53,14 +53,14 @@ Rota PT: `/` · Imagens: `referencias/imagens/01-*.jpg` · HTML: `referencias/ht
 
 - **Rótulo (mono):** Experiência
 - **H2:** Produtos em produção, usados todos os dias
-- **Texto:** Antes da Logium, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics.
+- **Texto:** Plataformas e sites que a Logium desenvolveu para os seus clientes e que estão no ar hoje.
 - **Link:** Ver todos os projetos → /projetos
-- **Imagem (placeholder):** [Print do GAUSS Capacity Planning]
-- **Rótulo (mono):** Plataforma web · Backend
+- **Imagem:** print do GAUSS Capacity Planning (`public/projetos/gauss-capacity-planning.webp`)
+- **Rótulo (mono):** Plataforma web
 - **H3:** GAUSS Capacity Planning
 - **Texto:** Plataforma de planejamento de capacidade, com importação de planilhas processada em fila e consulta de previsões.
-- **Link:** Ler o case → /projetos/gauss-capacity-planning
-- **Imagem (placeholder):** [Print da Gauss Academy]
+- **Link:** Ver o site → https://gausscapacityplanning.com/
+- **Imagem:** print da Gauss Academy (`public/projetos/gauss-academy.webp`)
 - **Rótulo (mono):** Plataforma de cursos
 - **H3:** Gauss Academy
 - **Texto:** Cursos online para profissionais de planejamento de call center, com trilhas por nível e certificado de conclusão.
@@ -73,7 +73,7 @@ Rota PT: `/` · Imagens: `referencias/imagens/01-*.jpg` · HTML: `referencias/ht
 - **H3:** Valor fechado
 - **Texto:** O preço da proposta não muda no meio do projeto, a não ser que você peça algo novo.
 - **H3:** O código é seu
-- **Texto:** Código-fonte, domínio, hospedagem e acessos ficam no seu nome.
+- **Texto:** Código-fonte, domínio e acessos ficam no seu nome. A hospedagem fica com a gente, configurada e monitorada.
 - **H3:** Você acompanha tudo
 - **Texto:** Versão de teste atualizada toda semana e conversa direta com quem programa.
 - **H3:** Suporte depois da entrega
@@ -328,8 +328,8 @@ Rota PT: `/servicos/sistemas-sob-medida` · Imagens: `referencias/imagens/05-*.j
 
 ### Seção 2 · fundo: --surf
 
-- **Visual:** mockup "Exemplo: sistema de gestão para barbearia" → componente <DashboardMockup/> (ver imagens de referência)
-- **Legenda:** // Exemplo: sistema de gestão para barbearia
+- **Visual:** demo animada em loop "Exemplo: painel de pedidos de um negócio de serviços" → componente <DashboardDemo/> (ver ESTRUTURA.md)
+- **Legenda:** // Exemplo: painel de pedidos de um negócio de serviços
 
 ### Seção 3 — Faz sentido para você se… · fundo: --bg
 
@@ -405,22 +405,22 @@ Rota PT: `/projetos` · Imagens: `referencias/imagens/06-*.jpg` · HTML: `refere
 - **Breadcrumb:** Início › Projetos
 - **Rótulo (mono):** Projetos
 - **H1:** Experiência em produtos reais
-- **Texto:** Antes da Logium, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics. Os primeiros cases de clientes da Logium entram aqui assim que forem publicados.
+- **Texto:** Projetos que a Logium desenvolveu para os seus clientes: plataformas web, cursos online e sites institucionais, todos em produção e usados todos os dias.
 - **Botão principal:** Pedir orçamento → /contato
 
 ### Seção 2 · fundo: --bg
 
-- **Imagem (placeholder):** [Print do GAUSS Capacity Planning]
-- **Rótulo (mono):** Plataforma web · Backend
+- **Imagem:** print do GAUSS Capacity Planning (`public/projetos/gauss-capacity-planning.webp`)
+- **Rótulo (mono):** Plataforma web
 - **H3:** GAUSS Capacity Planning
 - **Texto:** Plataforma de planejamento de capacidade, com importação de planilhas processada em fila e consulta de previsões.
-- **Link:** Ler o case → /projetos/gauss-capacity-planning
-- **Imagem (placeholder):** [Print da Gauss Academy]
+- **Link:** Ver o site → https://gausscapacityplanning.com/
+- **Imagem:** print da Gauss Academy (`public/projetos/gauss-academy.webp`)
 - **Rótulo (mono):** Plataforma de cursos
 - **H3:** Gauss Academy
 - **Texto:** Cursos online para profissionais de planejamento de call center, com trilhas por nível e certificado de conclusão.
 - **Link:** Ver o site → https://gaussacademy.com.br/
-- **Imagem (placeholder):** [Print do site da Nexus]
+- **Imagem:** print do site da Nexus (`public/projetos/nexus.webp`)
 - **Rótulo (mono):** Site institucional
 - **H3:** Nexus Advanced Analytics
 - **Texto:** Site da empresa de analytics e IA, com plataformas, serviços e contato.
@@ -439,70 +439,16 @@ Rota PT: `/projetos` · Imagens: `referencias/imagens/06-*.jpg` · HTML: `refere
 - **Botão principal:** Pedir orçamento → /contato
 - **Botão secundário:** Ver projetos → /projetos
 
-## 07 · Case · GAUSS Capacity Planning
-
-Rota PT: `/projetos/gauss-capacity-planning` · Imagens: `referencias/imagens/07-*.jpg` · HTML: `referencias/html/S-Case-GCP-wide.html`
-
-### Seção 1 — GAUSS Capacity Planning · fundo: --surf
-
-- **Breadcrumb:** Início › Projetos › GAUSS Capacity Planning
-- **Rótulo (mono):** Case · Plataforma web
-- **H1:** GAUSS Capacity Planning
-- **Texto:** Plataforma de planejamento de capacidade desenvolvida pela Nexus Advanced Analytics. O fundador da Logium trabalhou no backend como dev full stack.
-- **Botão principal:** Ver o produto → https://gausscapacityplanning.com/
-- **Botão secundário:** Todos os projetos → /projetos
-
-### Seção 2 · fundo: --bg
-
-- **Imagem (placeholder):** [Print principal do GAUSS Capacity Planning]
-- **Texto curto:** EMPRESA
-- **Texto curto:** Nexus Advanced Analytics
-- **Texto curto:** PAPEL
-- **Texto curto:** Desenvolvimento backend
-- **Texto curto:** TIPO
-- **Texto curto:** Plataforma web (SaaS)
-- **Texto curto:** STACK
-- **Texto curto:** C#, ASP.NET Core, Entity Framework, MySQL
-
-### Seção 3 — O problema · fundo: --bg
-
-- **Rótulo (mono):** Contexto
-- **H2:** O problema
-- **Texto:** [Descreva em 2 ou 3 frases o problema que a plataforma resolve para os clientes da Nexus e por que planejar capacidade é difícil sem ela.]
-
-### Seção 4 — Contribuição no backend · fundo: --bg
-
-- **Rótulo (mono):** O que foi feito
-- **H2:** Contribuição no backend
-- **Texto:** Trabalho no backend da plataforma, em C# e ASP.NET Core, com arquitetura em camadas e Entity Framework sobre MySQL.
-  - Importação de planilhas processada em fila, com validação dos dados antes de entrar no sistema
-  - Endpoints de consulta de previsões otimizados para evitar consultas repetidas ao banco
-  - Relacionamentos entre cenários e escalas modelados no banco com Entity Framework
-  - Operações de exclusão em transação, para manter os dados consistentes
-
-### Seção 5 — O que levamos para os projetos da Logium · fundo: --bg
-
-- **Rótulo (mono):** Aprendizados
-- **H2:** O que levamos para os projetos da Logium
-- **Texto:** [Escreva 2 ou 3 aprendizados deste projeto que você aplica nos sistemas dos seus clientes: por exemplo, validar dados importados de planilhas e pensar na integridade do banco desde o início.]
-
-### Seção 6 — Precisa de um sistema com essa robustez? · fundo: --band (faixa CTA)
-
-- **H2:** Precisa de um sistema com essa robustez?
-- **Texto:** A mesma forma de trabalhar, aplicada ao tamanho e ao orçamento do seu negócio.
-- **Botão principal:** Pedir orçamento → /contato
-- **Botão secundário:** Ver projetos → /projetos
-
 ## 08 · Sobre
 
 Rota PT: `/sobre` · Imagens: `referencias/imagens/08-*.jpg` · HTML: `referencias/html/S-Sobre-wide.html`
 
-### Seção 1 — [significado do nome Logium] · fundo: --surf
+### Seção 1 — A lógica é o elemento essencial de qualquer produto digital. · fundo: --surf
 
 - **Breadcrumb:** Início › Sobre
 - **Rótulo (mono):** Sobre a Logium
-- **H1:** [significado do nome Logium]
-- **Texto:** [significado do nome Logium] A Logium Tech é uma software house de São Paulo que desenvolve sites e sistemas sob medida para empresas no Brasil e no exterior.
+- **H1:** A lógica é o elemento essencial de qualquer produto digital.
+- **Texto:** Um site bonito sem uma estrutura bem pensada não converte. Um sistema sem lógica clara não escala. A Logium Tech é uma software house de São Paulo que desenvolve sites e sistemas sob medida para empresas no Brasil e no exterior.
 - **Botão principal:** Falar com a gente → /contato
 - **Botão secundário:** Ver serviços → /servicos
 
@@ -510,8 +456,8 @@ Rota PT: `/sobre` · Imagens: `referencias/imagens/08-*.jpg` · HTML: `referenci
 
 - **Rótulo (mono):** Quem somos
 - **H2:** Uma software house feita para quem não é da área de tecnologia
-- **Texto:** A maioria dos nossos clientes não quer saber de framework ou banco de dados. Eles querem vender mais, parar de perder tempo com planilhas e ter uma presença online que passe confiança. Nosso trabalho é transformar essa necessidade em um site ou sistema que funcione, sem jargão e sem surpresas.
-- **Texto:** Atendemos pequenos e médios negócios no Brasil e empresas de outros países que procuram um parceiro técnico confiável, com comunicação clara em português ou em inglês.
+- **Texto:** A maioria dos nossos clientes não quer saber de framework ou banco de dados. Eles querem vender mais, parar de perder tempo com planilhas e ter uma presença online que passe confiança. Nosso trabalho é transformar essa necessidade em um site ou sistema que funcione, sem tecniquês e sem surpresas.
+- **Texto:** Atendemos negócios de todos os portes e segmentos, no Brasil e em outros países, que procuram um parceiro técnico confiável, com comunicação clara em português ou em inglês.
 - **SEDE:** São Paulo, Brasil
 - **ATENDIMENTO:** Brasil e exterior
 - **IDIOMAS:** Português e inglês
@@ -524,11 +470,11 @@ Rota PT: `/sobre` · Imagens: `referencias/imagens/08-*.jpg` · HTML: `referenci
 - **Rótulo (mono):** Propósito
 - **H2:** Por que a Logium existe
 - **H3:** Missão
-- **Texto:** Levar a pequenos e médios negócios o mesmo cuidado técnico de grandes produtos de software, com escopo claro, preço justo e código que dura.
+- **Texto:** Levar a negócios de todos os portes e segmentos o mesmo cuidado técnico de grandes produtos de software, com escopo claro, preço justo e código que dura.
 - **H3:** Visão
 - **Texto:** Ser a primeira escolha de quem precisa de um parceiro técnico de confiança, no Brasil e fora dele.
 - **H3:** O nome
-- **Texto:** [significado do nome Logium]
+- **Texto:** Logium nasceu da junção de logic (lógica) com o sufixo -ium, o mesmo de elementos como titânio, hélio e lítio. No nosso símbolo, o L representa a base sólida, e o elétron em órbita, o seu negócio crescendo em volta de uma estrutura que não falha.
 
 ### Seção 4 — Como a gente trabalha · fundo: --bg
 
@@ -593,7 +539,7 @@ Rota PT: `/contato` · Imagens: `referencias/imagens/09-*.jpg` · HTML: `referen
 - **Etapa 02:** Conversa de 30 minutos — Uma chamada online para entender o negócio e o escopo.
 - **Etapa 03:** Proposta em até 3 dias úteis — Escopo, prazo e valor fechado por escrito.
 - **H2:** Prefere falar direto?
-- **Link:** [contato@seudominio.com] → #conteudo
+- **Link:** suporte@logiumtech.com → mailto:suporte@logiumtech.com
 - **Link:** [WhatsApp com DDD] → #conteudo
 - **Texto com ícone:** Segunda a sexta, [horário de atendimento]
 

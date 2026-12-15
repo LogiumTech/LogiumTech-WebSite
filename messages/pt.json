@@ -58,41 +58,87 @@
     ],
     "projects": {
       "gcp": {
-        "image": "[Print do GAUSS Capacity Planning]",
-        "tag": "Plataforma web · Backend",
+        "image": "Tela de acesso do GAUSS Capacity Planning",
+        "tag": "Plataforma web",
         "title": "GAUSS Capacity Planning",
         "text": "Plataforma de planejamento de capacidade, com importação de planilhas processada em fila e consulta de previsões.",
-        "link": "Ler o case"
+        "link": "Ver o site"
       },
       "academy": {
-        "image": "[Print da Gauss Academy]",
+        "image": "Página inicial da Gauss Academy",
         "tag": "Plataforma de cursos",
         "title": "Gauss Academy",
         "text": "Cursos online para profissionais de planejamento de call center, com trilhas por nível e certificado de conclusão.",
         "link": "Ver o site"
       },
       "nexus": {
-        "image": "[Print do site da Nexus]",
+        "image": "Página inicial do site da Nexus Advanced Analytics",
         "tag": "Site institucional",
         "title": "Nexus Advanced Analytics",
         "text": "Site da empresa de analytics e IA, com plataformas, serviços e contato.",
         "link": "Ver o site"
       }
     },
-    "mockup": {
-      "caption": "Exemplo: sistema de gestão para barbearia",
-      "panel": "Barbearia · Painel",
-      "menu": ["Agenda", "Clientes", "Serviços", "Financeiro"],
-      "today": "Agenda de hoje",
-      "newBooking": "Novo horário",
-      "rows": [
-        { "time": "09:00", "service": "Corte + barba", "pro": "Profissional A", "status": "Confirmado" },
-        { "time": "10:30", "service": "Corte", "pro": "Profissional B", "status": "Confirmado" },
-        { "time": "11:15", "service": "Barba", "pro": "Profissional A", "status": "Aguardando" },
-        { "time": "14:00", "service": "Corte infantil", "pro": "Profissional C", "status": "Confirmado" }
+    "demo": {
+      "caption": "Exemplo: painel de pedidos de um negócio de serviços",
+      "panel": "Sua empresa · Painel",
+      "menu": [
+        "Painel",
+        "Pedidos",
+        "Clientes",
+        "Financeiro"
       ],
-      "costs": "Custos do mês",
-      "bars": ["Aluguel", "Produtos", "Comissões"]
+      "title": "Pedidos de hoje",
+      "newOrder": "Novo pedido",
+      "kpis": [
+        "Hoje",
+        "Em andamento",
+        "Concluídos"
+      ],
+      "status": {
+        "new": "Novo",
+        "doing": "Em andamento",
+        "done": "Concluído"
+      },
+      "toast": "Novo pedido recebido",
+      "toastDetail": "Orçamento de instalação · Cliente E",
+      "rows": [
+        {
+          "time": "08:30",
+          "service": "Visita técnica",
+          "client": "Cliente A"
+        },
+        {
+          "time": "09:15",
+          "service": "Orçamento de reforma",
+          "client": "Cliente B"
+        },
+        {
+          "time": "10:00",
+          "service": "Manutenção preventiva",
+          "client": "Cliente C"
+        },
+        {
+          "time": "11:20",
+          "service": "Instalação elétrica",
+          "client": "Cliente D"
+        }
+      ],
+      "incoming": {
+        "time": "11:45",
+        "service": "Orçamento de instalação",
+        "client": "Cliente E"
+      },
+      "week": "Pedidos na semana",
+      "days": [
+        "Seg",
+        "Ter",
+        "Qua",
+        "Qui",
+        "Sex",
+        "Sáb",
+        "Dom"
+      ]
     },
     "footer": {
       "tagline": "Sites, landing pages e sistemas sob medida para empresas no Brasil e no exterior.",
@@ -128,7 +174,7 @@
     "work": {
       "eyebrow": "Experiência",
       "title": "Produtos em produção, usados todos os dias",
-      "text": "Antes da Logium, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics.",
+      "text": "Plataformas e sites que a Logium desenvolveu para os seus clientes e que estão no ar hoje.",
       "all": "Ver todos os projetos"
     },
     "commitments": {
@@ -136,7 +182,7 @@
       "title": "O que você pode esperar da Logium",
       "items": [
         { "title": "Valor fechado", "text": "O preço da proposta não muda no meio do projeto, a não ser que você peça algo novo." },
-        { "title": "O código é seu", "text": "Código-fonte, domínio, hospedagem e acessos ficam no seu nome." },
+        { "title": "O código é seu", "text": "Código-fonte, domínio e acessos ficam no seu nome. A hospedagem fica com a gente, configurada e monitorada." },
         { "title": "Você acompanha tudo", "text": "Versão de teste atualizada toda semana e conversa direta com quem programa." },
         { "title": "Suporte depois da entrega", "text": "Ajustes inclusos por {adj} e manutenção mensal opcional depois disso." }
       ]
@@ -367,7 +413,7 @@
         "title": "Dúvidas sobre sistemas sob medida",
         "items": [
           { "q": "Por que não usar um sistema pronto?", "a": "Sistemas prontos funcionam bem para processos comuns. Quando o seu negócio tem regras próprias, um sistema sob medida evita adaptações, planilhas paralelas e mensalidades por usuário." },
-          { "q": "Quem é dono do sistema?", "a": "Você. Código-fonte, banco de dados e hospedagem ficam no seu nome, com documentação para qualquer desenvolvedor dar continuidade." },
+          { "q": "Quem é dono do sistema?", "a": "Você. Código-fonte, banco de dados e domínio ficam no seu nome, com documentação para qualquer desenvolvedor dar continuidade. A hospedagem fica com a gente, configurada e monitorada." },
           { "q": "Dá para começar pequeno?", "a": "Sim, e é o que recomendamos. A primeira etapa resolve o problema mais urgente, e o sistema cresce conforme o uso." }
         ]
       },
@@ -382,7 +428,7 @@
     "hero": {
       "eyebrow": "Projetos",
       "title": "Experiência em produtos reais",
-      "lead": "Antes da Logium, o fundador desenvolveu estes produtos como dev full stack na Nexus Advanced Analytics. Os primeiros cases de clientes da Logium entram aqui assim que forem publicados."
+      "lead": "Projetos que a Logium desenvolveu para os seus clientes: plataformas web, cursos online e sites institucionais, todos em produção e usados todos os dias."
     },
     "listLabel": "Lista de projetos",
     "stack": {
@@ -395,62 +441,20 @@
     }
   },
 
-  "case": {
-    "hero": {
-      "eyebrow": "Case · Plataforma web",
-      "title": "GAUSS Capacity Planning",
-      "lead": "Plataforma de planejamento de capacidade desenvolvida pela Nexus Advanced Analytics. O fundador da Logium trabalhou no backend como dev full stack.",
-      "primary": "Ver o produto",
-      "secondary": "Todos os projetos"
-    },
-    "overviewLabel": "Visão geral do projeto",
-    "image": "[Print principal do GAUSS Capacity Planning]",
-    "facts": [
-      { "label": "Empresa", "value": "Nexus Advanced Analytics" },
-      { "label": "Papel", "value": "Desenvolvimento backend" },
-      { "label": "Tipo", "value": "Plataforma web (SaaS)" },
-      { "label": "Stack", "value": "C#, ASP.NET Core, Entity Framework, MySQL" }
-    ],
-    "context": {
-      "eyebrow": "Contexto",
-      "title": "O problema",
-      "text": "[Descreva em 2 ou 3 frases o problema que a plataforma resolve para os clientes da Nexus e por que planejar capacidade é difícil sem ela.]"
-    },
-    "work": {
-      "eyebrow": "O que foi feito",
-      "title": "Contribuição no backend",
-      "text": "Trabalho no backend da plataforma, em C# e ASP.NET Core, com arquitetura em camadas e Entity Framework sobre MySQL.",
-      "items": [
-        "Importação de planilhas processada em fila, com validação dos dados antes de entrar no sistema",
-        "Endpoints de consulta de previsões otimizados para evitar consultas repetidas ao banco",
-        "Relacionamentos entre cenários e escalas modelados no banco com Entity Framework",
-        "Operações de exclusão em transação, para manter os dados consistentes"
-      ]
-    },
-    "learn": {
-      "eyebrow": "Aprendizados",
-      "title": "O que levamos para os projetos da Logium",
-      "text": "[Escreva 2 ou 3 aprendizados deste projeto que você aplica nos sistemas dos seus clientes: por exemplo, validar dados importados de planilhas e pensar na integridade do banco desde o início.]"
-    },
-    "cta": {
-      "title": "Precisa de um sistema com essa robustez?",
-      "text": "A mesma forma de trabalhar, aplicada ao tamanho e ao orçamento do seu negócio."
-    }
-  },
 
   "about": {
     "hero": {
       "eyebrow": "Sobre a Logium",
-      "title": "[significado do nome Logium]",
-      "lead": "[significado do nome Logium] A Logium Tech é uma software house de São Paulo que desenvolve sites e sistemas sob medida para empresas no Brasil e no exterior.",
+      "title": "A lógica é o elemento essencial de qualquer produto digital.",
+      "lead": "Um site bonito sem uma estrutura bem pensada não converte. Um sistema sem lógica clara não escala. A Logium Tech é uma software house de São Paulo que desenvolve sites e sistemas sob medida para empresas no Brasil e no exterior.",
       "primary": "Falar com a gente",
       "secondary": "Ver serviços"
     },
     "who": {
       "eyebrow": "Quem somos",
       "title": "Uma software house feita para quem não é da área de tecnologia",
-      "p1": "A maioria dos nossos clientes não quer saber de framework ou banco de dados. Eles querem vender mais, parar de perder tempo com planilhas e ter uma presença online que passe confiança. Nosso trabalho é transformar essa necessidade em um site ou sistema que funcione, sem jargão e sem surpresas.",
-      "p2": "Atendemos pequenos e médios negócios no Brasil e empresas de outros países que procuram um parceiro técnico confiável, com comunicação clara em português ou em inglês.",
+      "p1": "A maioria dos nossos clientes não quer saber de framework ou banco de dados. Eles querem vender mais, parar de perder tempo com planilhas e ter uma presença online que passe confiança. Nosso trabalho é transformar essa necessidade em um site ou sistema que funcione, sem tecniquês e sem surpresas.",
+      "p2": "Atendemos negócios de todos os portes e segmentos, no Brasil e em outros países, que procuram um parceiro técnico confiável, com comunicação clara em português ou em inglês.",
       "facts": [
         { "label": "Sede", "value": "São Paulo, Brasil" },
         { "label": "Atendimento", "value": "Brasil e exterior" },
@@ -464,9 +468,9 @@
       "eyebrow": "Propósito",
       "title": "Por que a Logium existe",
       "items": [
-        { "title": "Missão", "text": "Levar a pequenos e médios negócios o mesmo cuidado técnico de grandes produtos de software, com escopo claro, preço justo e código que dura." },
+        { "title": "Missão", "text": "Levar a negócios de todos os portes e segmentos o mesmo cuidado técnico de grandes produtos de software, com escopo claro, preço justo e código que dura." },
         { "title": "Visão", "text": "Ser a primeira escolha de quem precisa de um parceiro técnico de confiança, no Brasil e fora dele." },
-        { "title": "O nome", "text": "[significado do nome Logium]" }
+        { "title": "O nome", "text": "Logium nasceu da junção de logic (lógica) com o sufixo -ium, o mesmo de elementos como titânio, hélio e lítio. No nosso símbolo, o L representa a base sólida, e o elétron em órbita, o seu negócio crescendo em volta de uma estrutura que não falha." }
       ]
     },
     "values": {
@@ -580,7 +584,6 @@
     "sites-institucionais": { "title": "Sites institucionais" },
     "sistemas-sob-medida": { "title": "Sistemas sob medida" },
     "projects": { "title": "Projetos" },
-    "case": { "title": "Case GAUSS Capacity Planning" },
     "about": { "title": "Sobre" },
     "contact": { "title": "Contato e orçamento" }
   }

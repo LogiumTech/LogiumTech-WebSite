@@ -58,41 +58,87 @@
     ],
     "projects": {
       "gcp": {
-        "image": "[GAUSS Capacity Planning screenshot]",
-        "tag": "Web platform · Backend",
+        "image": "GAUSS Capacity Planning sign-in screen",
+        "tag": "Web platform",
         "title": "GAUSS Capacity Planning",
         "text": "Capacity planning platform with queue-based spreadsheet imports and forecast queries.",
-        "link": "Read the case study"
+        "link": "Visit the site"
       },
       "academy": {
-        "image": "[Gauss Academy screenshot]",
+        "image": "Gauss Academy home page",
         "tag": "Course platform",
         "title": "Gauss Academy",
         "text": "Online courses for call center planning professionals, with learning paths by level and a certificate of completion.",
         "link": "Visit the site"
       },
       "nexus": {
-        "image": "[Nexus website screenshot]",
+        "image": "Nexus Advanced Analytics website home page",
         "tag": "Business website",
         "title": "Nexus Advanced Analytics",
         "text": "Website for the analytics and AI company, with platforms, services and contact.",
         "link": "Visit the site"
       }
     },
-    "mockup": {
-      "caption": "Example: management system for a barbershop",
-      "panel": "Barbershop · Dashboard",
-      "menu": ["Schedule", "Clients", "Services", "Finance"],
-      "today": "Today's schedule",
-      "newBooking": "New booking",
-      "rows": [
-        { "time": "09:00", "service": "Haircut + beard", "pro": "Barber A", "status": "Confirmed" },
-        { "time": "10:30", "service": "Haircut", "pro": "Barber B", "status": "Confirmed" },
-        { "time": "11:15", "service": "Beard", "pro": "Barber A", "status": "Pending" },
-        { "time": "14:00", "service": "Kids haircut", "pro": "Barber C", "status": "Confirmed" }
+    "demo": {
+      "caption": "Example: order dashboard for a service business",
+      "panel": "Your company · Dashboard",
+      "menu": [
+        "Dashboard",
+        "Orders",
+        "Clients",
+        "Finance"
       ],
-      "costs": "Costs this month",
-      "bars": ["Rent", "Products", "Commissions"]
+      "title": "Today's orders",
+      "newOrder": "New order",
+      "kpis": [
+        "Today",
+        "In progress",
+        "Completed"
+      ],
+      "status": {
+        "new": "New",
+        "doing": "In progress",
+        "done": "Completed"
+      },
+      "toast": "New order received",
+      "toastDetail": "Installation quote · Client E",
+      "rows": [
+        {
+          "time": "08:30",
+          "service": "Site visit",
+          "client": "Client A"
+        },
+        {
+          "time": "09:15",
+          "service": "Renovation quote",
+          "client": "Client B"
+        },
+        {
+          "time": "10:00",
+          "service": "Preventive maintenance",
+          "client": "Client C"
+        },
+        {
+          "time": "11:20",
+          "service": "Electrical installation",
+          "client": "Client D"
+        }
+      ],
+      "incoming": {
+        "time": "11:45",
+        "service": "Installation quote",
+        "client": "Client E"
+      },
+      "week": "Orders this week",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ]
     },
     "footer": {
       "tagline": "Websites, landing pages and custom systems for companies in Brazil and abroad.",
@@ -128,7 +174,7 @@
     "work": {
       "eyebrow": "Experience",
       "title": "Products in production, used every day",
-      "text": "Before Logium, the founder built these products as a full stack developer at Nexus Advanced Analytics.",
+      "text": "Platforms and websites Logium has built for its clients, live today.",
       "all": "See all work"
     },
     "commitments": {
@@ -136,7 +182,7 @@
       "title": "What you can expect from Logium",
       "items": [
         { "title": "Fixed price", "text": "The proposal price doesn't change mid-project, unless you ask for something new." },
-        { "title": "The code is yours", "text": "Source code, domain, hosting and access are all in your name." },
+        { "title": "The code is yours", "text": "Source code, domain and access are all in your name. Hosting stays with us, set up and monitored." },
         { "title": "You follow everything", "text": "A test version (staging link) updated every week and direct contact with the person writing the code." },
         { "title": "Support after delivery", "text": "Adjustments included for {adj} and optional monthly maintenance after that." }
       ]
@@ -367,7 +413,7 @@
         "title": "Questions about custom web systems",
         "items": [
           { "q": "Why not use off-the-shelf software?", "a": "Off-the-shelf software works well for common processes. When your business has its own rules, a custom system avoids workarounds, side spreadsheets and per-user monthly fees." },
-          { "q": "Who owns the system?", "a": "You do. Source code, database and hosting are in your name, with documentation so any developer can carry it forward." },
+          { "q": "Who owns the system?", "a": "You do. Source code, database and domain are in your name, with documentation so any developer can carry it forward. Hosting stays with us, set up and monitored." },
           { "q": "Can we start small?", "a": "Yes, and that's what we recommend. The first stage solves the most urgent problem, and the system grows as it's used." }
         ]
       },
@@ -382,7 +428,7 @@
     "hero": {
       "eyebrow": "Work",
       "title": "Experience with real products",
-      "lead": "Before Logium, the founder built these products as a full stack developer at Nexus Advanced Analytics. Logium's first client case studies will be added here as soon as they're published."
+      "lead": "Projects Logium has built for its clients: web platforms, online courses and business websites, all in production and used every day."
     },
     "listLabel": "List of projects",
     "stack": {
@@ -395,62 +441,20 @@
     }
   },
 
-  "case": {
-    "hero": {
-      "eyebrow": "Case study · Web platform",
-      "title": "GAUSS Capacity Planning",
-      "lead": "Capacity planning platform developed by Nexus Advanced Analytics. Logium's founder worked on the backend as a full stack developer.",
-      "primary": "View the product",
-      "secondary": "All work"
-    },
-    "overviewLabel": "Project overview",
-    "image": "[Main GAUSS Capacity Planning screenshot]",
-    "facts": [
-      { "label": "Company", "value": "Nexus Advanced Analytics" },
-      { "label": "Role", "value": "Backend development" },
-      { "label": "Type", "value": "Web platform (SaaS)" },
-      { "label": "Stack", "value": "C#, ASP.NET Core, Entity Framework, MySQL" }
-    ],
-    "context": {
-      "eyebrow": "Context",
-      "title": "The problem",
-      "text": "[Describe in 2 or 3 sentences the problem the platform solves for Nexus's clients and why capacity planning is hard without it.]"
-    },
-    "work": {
-      "eyebrow": "What was done",
-      "title": "Backend contribution",
-      "text": "Work on the platform's backend, in C# and ASP.NET Core, with a layered architecture and Entity Framework on MySQL.",
-      "items": [
-        "Queue-based spreadsheet imports, with data validated before it enters the system",
-        "Forecast query endpoints optimized to avoid repeated database queries",
-        "Relationships between scenarios and schedules modeled in the database with Entity Framework",
-        "Delete operations wrapped in transactions to keep the data consistent"
-      ]
-    },
-    "learn": {
-      "eyebrow": "Lessons learned",
-      "title": "What we bring to Logium projects",
-      "text": "[Write 2 or 3 lessons from this project that you apply to your clients' systems: for example, validating data imported from spreadsheets and thinking about database integrity from the start.]"
-    },
-    "cta": {
-      "title": "Need a system this robust?",
-      "text": "The same way of working, scaled to the size and budget of your business."
-    }
-  },
 
   "about": {
     "hero": {
       "eyebrow": "About Logium",
-      "title": "[meaning of the name Logium]",
-      "lead": "[meaning of the name Logium] Logium Tech is a software studio from São Paulo that builds websites and custom systems for companies in Brazil and abroad.",
+      "title": "Logic is the raw material of great software.",
+      "lead": "Invisible, yet holding up every website, landing page and system we deliver. Logium Tech is a software studio from São Paulo that builds websites and custom systems for companies in Brazil and abroad.",
       "primary": "Talk to us",
       "secondary": "See services"
     },
     "who": {
       "eyebrow": "Who we are",
       "title": "A software studio built for people outside the tech world",
-      "p1": "Most of our clients don't care about frameworks or databases. They want to sell more, stop wasting time on spreadsheets and have an online presence that earns trust. Our job is to turn that need into a website or system that works, with no jargon and no surprises.",
-      "p2": "We work with small and mid-sized businesses in Brazil and with companies from other countries looking for a reliable technical partner, with clear communication in Portuguese or English.",
+      "p1": "Most of our clients don't care about frameworks or databases. They want to sell more, stop wasting time on spreadsheets and have an online presence that earns trust. Our job is to turn that need into a website or system that works, with no tech-speak and no surprises.",
+      "p2": "We work with businesses of every size and industry, in Brazil and abroad, looking for a reliable technical partner, with clear communication in Portuguese or English.",
       "facts": [
         { "label": "Headquarters", "value": "São Paulo, Brazil" },
         { "label": "Clients", "value": "Brazil and abroad" },
@@ -464,9 +468,9 @@
       "eyebrow": "Purpose",
       "title": "Why Logium exists",
       "items": [
-        { "title": "Mission", "text": "To bring small and mid-sized businesses the same technical care as large software products, with a clear scope, a fair price and code that lasts." },
+        { "title": "Mission", "text": "To bring businesses of every size and industry the same technical care as large software products, with a clear scope, a fair price and code that lasts." },
         { "title": "Vision", "text": "To be the first choice for anyone who needs a trustworthy technical partner, in Brazil and beyond." },
-        { "title": "The name", "text": "[meaning of the name Logium]" }
+        { "title": "The name", "text": "Our name blends logic with -ium, the ending of chemical elements like titanium and helium. That's why our symbol is an L in orbit: an element that keeps everything around it moving." }
       ]
     },
     "values": {
@@ -580,7 +584,6 @@
     "sites-institucionais": { "title": "Business websites" },
     "sistemas-sob-medida": { "title": "Custom web systems" },
     "projects": { "title": "Work" },
-    "case": { "title": "GAUSS Capacity Planning case study" },
     "about": { "title": "About" },
     "contact": { "title": "Contact and quote" }
   }

@@ -37,7 +37,7 @@ Requisitos: Node 20 ou mais novo.
 | Prazos e compromissos (1 dia útil, 3 dias úteis, 1 a 2 semanas, 2 a 4 semanas, 30 dias) | `content/terms.ts` (as mensagens usam `{resp}`, `{prop}`, `{lpTime}`, `{siteTime}` e `{adj}`) |
 | E-mail, WhatsApp, LinkedIn e horário de atendimento | `content/contact.ts` (preencha `label` e `href`) |
 | Serviços (ícone, rota, visual, tecnologias) | `content/services.ts` |
-| Projetos (links e prints) | `content/projects.ts` |
+| Projetos (links e prints) | `content/projects.ts` e `public/projetos/` |
 | Chips de tecnologia da Início e de Projetos | `content/stack.ts` |
 | Rotas PT/EN | `i18n/routing.ts` (`pathnames`) |
 | Cores, fontes e raios | `app/globals.css` (tokens do tema claro e escuro) |
@@ -45,16 +45,13 @@ Requisitos: Node 20 ou mais novo.
 
 ### Placeholders que continuam visíveis entre [colchetes]
 
-- `[contato@seudominio.com]`, `[WhatsApp com DDD]`, `[LinkedIn]`, `[horário de atendimento]` → `content/contact.ts`
-- `[Print do GAUSS Capacity Planning]`, `[Print da Gauss Academy]`, `[Print do site da Nexus]` → coloque as imagens em `public/projetos/` e preencha `image` em `content/projects.ts` (passam a usar `next/image`)
-- `[Print principal do GAUSS Capacity Planning]` → `case.image` em `messages/*.json` e o `ImagePlaceholder` em `app/[locale]/projetos/[slug]/page.tsx`
-- Parágrafos de contexto e de aprendizados do case GCP → `case.context.text` e `case.learn.text` em `messages/*.json`
+- `[WhatsApp com DDD]`, `[LinkedIn]`, `[horário de atendimento]` → `content/contact.ts` (o e-mail já é suporte@logiumtech.com)
 - Domínio final → `NEXT_PUBLIC_SITE_URL`
 
 ## Estrutura
 
 ```
-app/[locale]/            páginas (Início, servicos, servicos/[slug], projetos, projetos/[slug], sobre, contato)
+app/[locale]/            páginas (Início, servicos, servicos/[slug], projetos, sobre, contato)
 app/[locale]/contato/    actions.ts (Server Action) e schema.ts (zod)
 app/sitemap.ts robots.ts manifest.ts
 components/layout/       Header, ServicesDropdown, MobileMenu, ThemeToggle, LocaleSwitch, Footer, SkipLink

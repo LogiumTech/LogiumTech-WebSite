@@ -14,7 +14,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Section, SideGrid } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Steps } from "@/components/ui/Steps";
-import { DashboardMockup } from "@/components/visuals/DashboardMockup";
+import { DashboardDemo } from "@/components/visuals/DashboardDemo";
 import { WireframeLanding } from "@/components/visuals/WireframeLanding";
 import { WireframeSite } from "@/components/visuals/WireframeSite";
 import { getService, services } from "@/content/services";
@@ -99,7 +99,7 @@ export default async function ServicePage({ params }: Props) {
       {isSystems ? (
         <section aria-label={t("mockupLabel")} className="bg-surf">
           <div className="hero-step-3 mx-auto max-w-[1200px] px-6 pb-20 pt-2">
-            <DashboardMockup />
+            <DashboardDemo />
           </div>
         </section>
       ) : null}

@@ -19,10 +19,6 @@ export const routing = defineRouting({
       en: "/services/custom-systems",
     },
     "/projetos": { pt: "/projetos", en: "/work" },
-    "/projetos/gauss-capacity-planning": {
-      pt: "/projetos/gauss-capacity-planning",
-      en: "/work/gauss-capacity-planning",
-    },
     "/sobre": { pt: "/sobre", en: "/about" },
     "/contato": { pt: "/contato", en: "/contact" },
   },

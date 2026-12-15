@@ -21,7 +21,6 @@ Português é o idioma padrão e fica sem prefixo. Inglês usa `/en`.
 | Sites institucionais | `/servicos/sites-institucionais` | `/en/services/business-websites` |
 | Sistemas sob medida | `/servicos/sistemas-sob-medida` | `/en/services/custom-systems` |
 | Projetos | `/projetos` | `/en/work` |
-| Case GAUSS Capacity Planning | `/projetos/gauss-capacity-planning` | `/en/work/gauss-capacity-planning` |
 | Sobre | `/sobre` | `/en/about` |
 | Contato / Orçamento | `/contato` | `/en/contact` |
 
@@ -49,7 +48,7 @@ components/
   ui/Button.tsx  ArrowLink.tsx  Eyebrow.tsx  SectionHeading.tsx  Section.tsx  Card.tsx  IconTile.tsx  Checklist.tsx
      Steps.tsx  Faq.tsx  Chips.tsx  ImagePlaceholder.tsx  Breadcrumb.tsx  CtaBand.tsx  PageHero.tsx
   brand/Logo.tsx  logo-paths.ts
-  visuals/DashboardMockup.tsx  WireframeLanding.tsx  WireframeSite.tsx
+  visuals/DashboardDemo.tsx  DashboardDemoView.tsx  WireframeLanding.tsx  WireframeSite.tsx
   sections/ServicesGrid.tsx  ProjectRows.tsx  CommitmentsGrid.tsx  ComparisonTable.tsx  ContactForm.tsx
 content/              # dados tipados: services.ts, projects.ts, process.ts, commitments.ts, faq.ts
 messages/pt.json  messages/en.json
@@ -85,26 +84,15 @@ Um L com uma órbita aberta e um elétron, referência ao "-ium" de elemento qu�
 ### Hero da Início
 - Fundo --bg. Eyebrow + H1 de 64px em largura total (max 960px).
 - Abaixo, uma linha com lead à esquerda (max 620px) e, à direita, os botões + "Resposta em até 1 dia útil." (14px, --mut).
-- Logo depois, uma faixa --surf (com bordas --line em cima e embaixo, padding 56px) contendo o `DashboardMockup`.
+- Logo depois, uma faixa --surf (com bordas --line em cima e embaixo, padding 56px) contendo o `DashboardDemo`.
 
-### DashboardMockup (visual principal; aparece na Início e em Sistemas)
-- Painel com fundo --bg, borda --line, raio 14, altura mínima de 380px e sombra `0 24px 60px var(--shadow)`. Tem `role="img"` e `aria-label` igual à legenda.
-- **Sidebar** (só ≥1024px): 184px de largura, fundo --surf e borda direita.
-  - Título "Barbearia · Painel" (12px/600, --mut).
-  - Itens com ícone de 16px: Agenda (ativo, fundo --chip, texto --ink), Clientes, Serviços, Financeiro.
-- **Conteúdo:**
-  - Topo: "Agenda de hoje" (Space Grotesk 17px/600) e o selo "Novo horário" (fundo primary, texto branco 12px, raio 8).
-  - 4 linhas em grid `56px 1fr auto`, cada uma com horário em mono 13px, serviço (14px/600) + profissional (12px --mut) e status (12px/600, --ok ou --warn):
-    - 09:00 · Corte + barba · Profissional A · Confirmado
-    - 10:30 · Corte · Profissional B · Confirmado
-    - 11:15 · Barba · Profissional A · Aguardando
-    - 14:00 · Corte infantil · Profissional C · Confirmado
-  - Card "Custos do mês" com 3 barras de 8px:
-    - Aluguel: 62%, primary
-    - Produtos: 34%, #2DD4BF
-    - Comissões: 46%, --mut
-- Legenda abaixo do painel em mono 13px --mut: "// Exemplo: sistema de gestão para barbearia".
-- Versão EN: Barbershop · Dashboard / Schedule, Clients, Services, Finance / Today's schedule / New booking / Haircut + beard, Haircut, Beard, Kids haircut / Barber A·B·C / Confirmed, Pending / Costs this month: Rent, Products, Commissions.
+### DashboardDemo (visual principal; aparece na Início e em Sistemas)
+- Painel de pedidos de um negócio de serviços, com fundo --bg, borda --line, raio 14, altura mínima de 380px e sombra `0 24px 60px var(--shadow)`. Tem `role="img"` e `aria-label` igual à legenda.
+- **Sidebar** (só ≥1024px): "Sua empresa · Painel" e os itens Painel (ativo), Pedidos, Clientes e Financeiro.
+- **Conteúdo:** título "Pedidos de hoje" + botão "Novo pedido"; 3 indicadores (Hoje, Em andamento, Concluídos); lista de 4 pedidos (horário, serviço, cliente e status); gráfico "Pedidos na semana" com 7 barras (sexta em destaque).
+- **Loop (~9s), só transform e opacity:** chega um aviso de novo pedido → o pedido entra no topo da lista → o status passa de Novo para Em andamento e depois Concluído → indicadores e gráfico atualizam → o painel esmaece e recomeça. O loop pausa fora da tela.
+- Legenda "// Exemplo: painel de pedidos de um negócio de serviços", digitada uma vez com cursor piscando.
+- Com movimento reduzido ou sem JS, o painel fica parado no estado inicial.
 
 ### Esboços (wireframes) das páginas de serviço
 - Decorativos (`aria-hidden`), com fundo --bg, borda --line, raio 14, padding 24 e sombra `0 16px 40px var(--shadow)`.
@@ -158,7 +146,7 @@ Um L com uma órbita aberta e um elétron, referência ao "-ium" de elemento qu�
 | Menu mobile | `Menu` |
 | Agenda / prazo | `Calendar` |
 | Clientes | `User` |
-| Serviços (barbearia) | `Scissors` |
+| Painel / Pedidos / Clientes (demo) | `LayoutDashboard` / `ClipboardList` / `Users` |
 | Financeiro | `CircleDollarSign` |
 | Checklist | `Check` |
 | Valor fechado / Transparência / Missão | `Target` |
@@ -183,7 +171,7 @@ Um L com uma órbita aberta e um elétron, referência ao "-ium" de elemento qu�
 - JSON-LD `Organization` com nome, URL, logo, área atendida e idiomas.
 
 ## Regras de conteúdo que não podem mudar
-1. **Os 3 projetos são da Nexus Advanced Analytics, o empregador atual do fundador.** Eles aparecem sempre como *experiência do fundador*, com a frase "Antes da Logium, o fundador desenvolveu estes produtos…", e **nunca** como cases ou clientes da Logium.
+1. **Os 3 projetos (GAUSS Capacity Planning, Gauss Academy e o site da Nexus Advanced Analytics) aparecem como projetos desenvolvidos pela Logium para os seus clientes**, cada um com o link para o site em produção.
 2. Não invente números, depoimentos, logos de clientes nem preços. O que não existe fica como placeholder entre [colchetes].
 3. A página Sobre fala **da empresa**, não da pessoa do fundador. Não coloque nome, foto nem currículo dele ali.
 4. Prazos e compromissos (1 dia útil, 3 dias úteis, 1 a 2 semanas, 2 a 4 semanas, entregas semanais, 30 dias de ajustes) estão no conteúdo. Centralize esses valores em `content/` para facilitar a troca.

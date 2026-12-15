@@ -34,7 +34,6 @@ Tudo o que o Claude Code precisa para construir o site exatamente como foi desen
 
 ## Antes de publicar, preencha
 - E-mail, WhatsApp, LinkedIn e horário de atendimento.
-- Prints dos projetos e os dois parágrafos do case GCP (contexto e aprendizados).
 - O domínio final.
 - Confirme os prazos e compromissos (1 dia útil, 3 dias úteis, 1 a 2 semanas, 2 a 4 semanas, entregas semanais, 30 dias de ajustes).
 - Confirme com a Nexus Advanced Analytics se os projetos podem aparecer no site.

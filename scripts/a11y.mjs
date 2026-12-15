@@ -5,7 +5,7 @@ import { AxeBuilder } from "@axe-core/playwright";
 const BASE = process.env.BASE_URL || "http://localhost:3100";
 const routes = [
   "/", "/servicos", "/servicos/landing-pages", "/servicos/sites-institucionais", "/servicos/sistemas-sob-medida",
-  "/projetos", "/projetos/gauss-capacity-planning", "/sobre", "/contato", "/en", "/en/contact",
+  "/projetos", "/sobre", "/contato", "/en", "/en/contact",
 ];
 const browser = await chromium.launch();
 let total = 0;

@@ -16,7 +16,6 @@ const pages = [
   ["04-servico-sites-institucionais", "/servicos/sites-institucionais"],
   ["05-servico-sistemas-sob-medida", "/servicos/sistemas-sob-medida"],
   ["06-projetos", "/projetos"],
-  ["07-case-gauss-capacity-planning", "/projetos/gauss-capacity-planning"],
   ["08-sobre", "/sobre"],
   ["09-contato", "/contato"],
 ];

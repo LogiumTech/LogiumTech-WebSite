@@ -7,7 +7,11 @@ import { getT } from "@/lib/i18n";
 import { cn } from "@/lib/cn";
 
 /** Projetos da experiência do fundador (imagem 5fr + texto 7fr). */
-export async function ProjectRows({ homeOnly = false }: { homeOnly?: boolean }) {
+/**
+ * `eagerFirst`: o primeiro projeto já está na primeira tela (página Projetos). A imagem carrega com
+ * prioridade e o bloco não espera a entrada no scroll, porque ele é o elemento de LCP.
+ */
+export async function ProjectRows({ homeOnly = false, eagerFirst = false }: { homeOnly?: boolean; eagerFirst?: boolean }) {
   const t = await getT("common.projects");
   const list = homeOnly ? projects.filter((p) => p.onHome) : projects;
 
@@ -18,7 +22,7 @@ export async function ProjectRows({ homeOnly = false }: { homeOnly?: boolean }) 
         return (
           <article
             key={p.key}
-            data-reveal
+            data-reveal={eagerFirst && i === 0 ? undefined : true}
             aria-labelledby={`project-${p.key}`}
             className={cn(
               "grid grid-cols-1 items-center gap-10 py-9 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]",
@@ -32,6 +36,10 @@ export async function ProjectRows({ homeOnly = false }: { homeOnly?: boolean }) 
                 height={p.image.height}
                 alt={t(`${p.key}.image`)}
                 sizes="(min-width: 1024px) 460px, 100vw"
+                priority={eagerFirst && i === 0}
+                // Os prints já são WebP leves (1440px, ~7–40 KB); servir direto evita um salto pelo otimizador
+                unoptimized
+                style={{ objectPosition: p.image.position ?? "center" }}
                 className="h-[262px] w-full rounded-[14px] border border-line object-cover"
               />
             ) : (

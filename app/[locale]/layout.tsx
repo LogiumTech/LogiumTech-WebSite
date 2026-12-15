@@ -10,6 +10,7 @@ import { SkipLink } from "@/components/layout/SkipLink";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { RevealObserver } from "@/components/motion/RevealObserver";
 import { htmlLang, routing, type Locale } from "@/i18n/routing";
+import { CONTACT_EMAIL } from "@/content/contact";
 import { getT } from "@/lib/i18n";
 import { absoluteUrl, siteUrl } from "@/lib/site";
 
@@ -78,6 +79,7 @@ export default async function LocaleLayout({
     name: "Logium Tech",
     url: absoluteUrl("/", locale as Locale),
     logo: `${siteUrl}/icon-512.png`,
+    email: CONTACT_EMAIL,
     description: t("footer.tagline"),
     address: { "@type": "PostalAddress", addressLocality: "São Paulo", addressRegion: "SP", addressCountry: "BR" },
     areaServed: ["BR", "Worldwide"],

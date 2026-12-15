@@ -5,9 +5,9 @@ import { chromium } from "playwright";
 const BASE = process.env.BASE_URL || "http://localhost:3100";
 const routes = [
   "/", "/servicos", "/servicos/landing-pages", "/servicos/sites-institucionais", "/servicos/sistemas-sob-medida",
-  "/projetos", "/projetos/gauss-capacity-planning", "/sobre", "/contato",
+  "/projetos", "/sobre", "/contato",
   "/en", "/en/services", "/en/services/landing-pages", "/en/services/business-websites", "/en/services/custom-systems",
-  "/en/work", "/en/work/gauss-capacity-planning", "/en/about", "/en/contact",
+  "/en/work", "/en/about", "/en/contact",
 ];
 const widths = [360, 375, 390, 768, 1024, 1280, 1440];
 let failures = 0;

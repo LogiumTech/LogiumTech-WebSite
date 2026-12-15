@@ -16,13 +16,14 @@ for (const block of pages) {
   if (!route && !isGlobal) continue;
   await page.goto(BASE + (route || "/"), { waitUntil: "networkidle" });
   await page.evaluate(() => document.querySelectorAll("details").forEach((d) => (d.open = true)));
-  const text = (await page.evaluate(() => document.body.innerText + "\n" +
+  // textContent: o texto como está no HTML, sem o text-transform do CSS (os rótulos ficam em maiúsculas)
+  const text = (await page.evaluate(() => [...document.querySelectorAll("body *")].filter((el) => !el.children.length).map((el) => el.textContent).join("\n") + "\n" +
     [...document.querySelectorAll("input,textarea")].map((e) => e.placeholder).join("\n") + "\n" +
     [...document.querySelectorAll("option")].map((o) => o.textContent).join("\n"))).replace(/\s+/g, " ");
 
   const strings = [];
   for (const line of block.split("\n")) {
-    if (/Rota PT|Imagens:|Visual:|Breadcrumb:|Card clicável|Chips de tecnologia|Resposta:\*\*\s*$/.test(line)) continue;
+    if (/Rota PT|Imagens:|Imagem|Visual:|Breadcrumb:|Card clicável|Chips de tecnologia|Resposta:\*\*\s*$/.test(line)) continue;
     let m = line.match(/^\s*-\s+\*\*[^*]+:\*\*\s+(.+)$/);
     if (m) {
       let v = m[1].replace(/\s+→\s+\S+$/, "").trim();

@@ -12,7 +12,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Section, SideGrid } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Steps, type Step } from "@/components/ui/Steps";
-import { DashboardMockup } from "@/components/visuals/DashboardMockup";
+import { DashboardDemo } from "@/components/visuals/DashboardDemo";
 import { mainStack } from "@/content/stack";
 import type { Locale } from "@/i18n/routing";
 import { count, getT } from "@/lib/i18n";
@@ -80,7 +80,7 @@ export default async function HomePage({ params }: Props) {
         </div>
         <div className="border-y border-line bg-surf">
           <div className="hero-step-3 mx-auto max-w-[1200px] px-6 py-14">
-            <DashboardMockup />
+            <DashboardDemo />
           </div>
         </div>
       </section>
