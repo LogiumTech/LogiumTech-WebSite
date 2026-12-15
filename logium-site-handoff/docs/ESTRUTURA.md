@@ -68,7 +68,7 @@ public/  favicon.ico, favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.
 ### Logo
 - `LogoMark`: SVG inline, `viewBox 0 0 64 64`.
   - Barra: `<rect x="10" y="8" width="9" height="48" rx="4.5">` com fill --heading.
-  - Chevron: `<path d="M50 12 L27 32 L50 52">` com stroke-width 9, pontas e cantos arredondados, stroke primary no claro e #6AA8FF no escuro.
+  - Chevron: `<path d="M50 12 L27 32 L50 52">` com stroke-width 9, pontas e cantos arredondados, stroke primary no claro e #2DD4BF no escuro.
 - `Logo`: LogoMark de 30px + "Logium" (Space Grotesk 700, 20px, tracking -0.03em, --heading) e "TECH" embaixo (Inter 600, 8px, tracking 0.42em, --mut).
 - Versões estáticas prontas em `logo/`.
 
@@ -96,7 +96,7 @@ public/  favicon.ico, favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.
     - 14:00 · Corte infantil · Profissional C · Confirmado
   - Card "Custos do mês" com 3 barras de 8px:
     - Aluguel: 62%, primary
-    - Produtos: 34%, #6AA8FF
+    - Produtos: 34%, #2DD4BF
     - Comissões: 46%, --mut
 - Legenda abaixo do painel em mono 13px --mut: "// Exemplo: sistema de gestão para barbearia".
 - Versão EN: Barbershop · Dashboard / Schedule, Clients, Services, Finance / Today's schedule / New booking / Haircut + beard, Haircut, Beard, Kids haircut / Barber A·B·C / Confirmed, Pending / Costs this month: Rent, Products, Commissions.
@@ -127,7 +127,7 @@ public/  favicon.ico, favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.
   - A primeira coluna é `<th scope="row">` (14px/600, --mut).
 - **CtaBand:**
   - Faixa --band com H2 branco e lead #CBD5E1 à esquerda.
-  - À direita, "Pedir orçamento" (principal) e "Ver projetos" (secundário claro, com borda #334A6E e texto branco).
+  - À direita, "Pedir orçamento" (principal) e "Ver projetos" (secundário claro, com borda #24433F e texto branco).
 - **ContactForm:**
   - Grupo "O que você precisa?" com 4 rádios no estilo card (2 colunas, borda --line2, raio 10, padding 16), `accent-color` primary e "Landing page" marcado por padrão.
   - Campos em 2 colunas: Nome*, E-mail*, Empresa (opcional), WhatsApp (opcional) e dois selects.
@@ -136,7 +136,7 @@ public/  favicon.ico, favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.
   - Estados: enviando (botão desabilitado com "Enviando…"), sucesso (mensagem "Pedido enviado! Respondemos em até 1 dia útil.") e erro.
   - Inclua um honeypot anti-spam.
 - **Footer:**
-  - Fundo #071A33, padding igual ao das seções e borda superior #1E3354.
+  - Fundo #061416, padding igual ao das seções e borda superior #16302F.
   - Grid 2fr + 3 × 1fr, que vira 1 coluna no mobile.
   - Títulos das colunas em 13px/600, maiúsculas, tracking 0.06em e #94A3B8. Links em #CBD5E1 com 15px; os placeholders de e-mail podem quebrar a palavra (`overflow-wrap:anywhere`).
 

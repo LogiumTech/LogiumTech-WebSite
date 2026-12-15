@@ -13,7 +13,7 @@ export async function ServicesGrid() {
         <li key={s.slug} className="flex">
           <Link
             href={s.href}
-            className="group flex w-full flex-col gap-4 rounded-[14px] border border-line bg-bg p-8 text-inherit no-underline transition-colors hover:border-line2"
+            className="group flex w-full flex-col gap-4 rounded-[14px] border border-line bg-bg p-8 text-inherit no-underline transition-colors duration-200 hover:border-acct"
           >
             <IconTile icon={s.icon} />
             <h3 className="m-0 font-display text-[22px] font-bold tracking-[-0.015em] text-heading">

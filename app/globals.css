@@ -4,49 +4,52 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Paleta "verde-petróleo": um único acento (teal) sobre neutros grafite/ardósia. */
 :root {
   --bg: #FFFFFF;
-  --surf: #F6F7F9;
-  --band: #0B2545;
-  --heading: #0B2545;
-  --strong: #0B2545;
+  --surf: #F5F7F7;
+  --band: #0B1F22;
+  --heading: #0B1F22;
+  --strong: #0B1F22;
   --ink: #0F172A;
   --ink2: #334155;
   --mut: #475569;
   --line: #E2E8F0;
   --line2: #CBD5E1;
-  --tint: #E8F0FC;
-  --ph: #E8EDF4;
-  --chip: #EEF2F7;
-  --acct: #1D5DB8;
+  --tint: #E6F4F2;
+  --ph: #EAF0EF;
+  --chip: #EAF0EF;
+  --acct: #0F766E;
   --ok: #15803D;
   --warn: #B45309;
   --err: #B91C1C;
-  --shadow: rgba(11, 37, 69, 0.12);
-  --focus: #1E6FD9;
+  --shadow: rgba(11, 31, 34, 0.12);
+  --focus: #0F766E;
+  --primary-hover: #0B5F59;
   color-scheme: light;
 }
 
 .dark {
-  --bg: #08162B;
-  --surf: #0D1E38;
-  --band: #0F2A4F;
+  --bg: #071416;
+  --surf: #0B1E21;
+  --band: #0D2629;
   --heading: #F1F5F9;
   --strong: #CBD5E1;
   --ink: #E2E8F0;
   --ink2: #CBD5E1;
-  --mut: #A3B1C6;
-  --line: #1E3354;
-  --line2: #334A6E;
-  --tint: #12305A;
-  --ph: #12305A;
-  --chip: #12305A;
-  --acct: #6AA8FF;
+  --mut: #A3B4B6;
+  --line: #16302F;
+  --line2: #24433F;
+  --tint: #0F2F2E;
+  --ph: #0F2F2E;
+  --chip: #0F2F2E;
+  --acct: #2DD4BF;
   --ok: #86EFAC;
   --warn: #FCD34D;
   --err: #FCA5A5;
   --shadow: rgba(0, 0, 0, 0.45);
-  --focus: #6AA8FF;
+  --focus: #2DD4BF;
+  --primary-hover: #0E837A; /* #0E8A80 daria 4,23:1 com texto branco */
   color-scheme: dark;
 }
 
@@ -71,15 +74,15 @@
   --color-shadow: var(--shadow);
 
   /* Cores fixas (iguais nos dois temas), definidas no DESIGN.md */
-  --color-primary: #1E6FD9;
-  --color-primary-hover: #185DB8;
-  --color-primary-light: #6AA8FF;
-  --color-footer: #071A33;
+  --color-primary: #0F766E;
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-light: #2DD4BF;
+  --color-footer: #061416;
   /* Texto e linhas sobre fundos escuros fixos (faixa CTA e rodapé) */
   --color-on-dark: #CBD5E1;
   --color-on-dark-mut: #94A3B8;
-  --color-on-dark-line: #1E3354;
-  --color-band-line: #334A6E;
+  --color-on-dark-line: #16302F;
+  --color-band-line: #24433F;
   /* Separador do breadcrumb e terceira barra do mockup */
   --color-crumb: #94A3B8;
   --color-slate: #475569;
@@ -136,3 +139,23 @@ details[open] .faq-plus { transform: rotate(45deg); }
 /* Links de texto: hover reforça a cor do título (igual à referência) */
 .link-hover:hover { color: var(--heading); }
 .dark .link-hover:hover { color: #FFFFFF; }
+
+/* Padrão discreto de grade de pontos, só no fundo dos heros. */
+.hero-grid {
+  position: relative;
+  isolation: isolate;
+}
+.hero-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(circle at center, var(--line) 1.2px, transparent 1.4px);
+  background-size: 24px 24px;
+  background-position: center top;
+  /* Some aos poucos para baixo e nas laterais, para não competir com o texto. */
+  -webkit-mask-image: radial-gradient(ellipse 80% 90% at 70% 0%, #000 30%, transparent 85%);
+  mask-image: radial-gradient(ellipse 80% 90% at 70% 0%, #000 30%, transparent 85%);
+  opacity: 0.9;
+}

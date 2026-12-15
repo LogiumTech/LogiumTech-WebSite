@@ -607,7 +607,7 @@ Rota PT: `/contato` · Imagens: `referencias/imagens/09-*.jpg` · HTML: `referen
 - Mobile (abaixo de 1024px): logo · botão de tema · botão "Menu" (aria-label "Abrir menu"). O botão "Menu" abre um painel com os mesmos links, o seletor de idioma e o botão "Pedir orçamento".
 - Skip link "Pular para o conteúdo", visível só no foco.
 
-## Global — Rodapé (fundo fixo #071A33 nos dois temas)
+## Global — Rodapé (fundo fixo #061416 nos dois temas)
 
 - Marca: logo para fundo escuro + "Sites, landing pages e sistemas sob medida para empresas no Brasil e no exterior."
 - Coluna SERVIÇOS: Landing pages · Sites institucionais · Sistemas sob medida.

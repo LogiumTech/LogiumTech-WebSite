@@ -38,7 +38,7 @@ Next.js 15 (App Router) + TypeScript strict + Tailwind CSS v4 + next-intl (PT pa
 - O texto é **exatamente** o do `CONTEUDO.md`. Placeholders entre [colchetes] continuam visíveis.
 - Os projetos GAUSS Capacity Planning, Gauss Academy e o site da Nexus Advanced Analytics aparecem **só como experiência do fundador na Nexus**, nunca como cases ou clientes da Logium.
 - Não invente números, depoimentos, logos de clientes nem preços.
-- Nos componentes, use só os tokens de cor do tema, nunca hex soltos (exceção: primary #1E6FD9 / hover #185DB8 e rodapé #071A33).
+- Nos componentes, use só os tokens de cor do tema, nunca hex soltos (exceção: primary #0F766E / hover #0B5F59 e rodapé #061416).
 - Sem gradientes, glassmorphism ou emoji. Ícones só do lucide-react, com traço 1.8.
 - Contraste mínimo de 4.5:1 nos dois temas. Foco visível. Alvos de toque com pelo menos 44px.
 - Se alguma coisa nas referências parecer contraditória, me pergunte antes de decidir.

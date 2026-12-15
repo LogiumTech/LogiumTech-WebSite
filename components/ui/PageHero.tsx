@@ -24,7 +24,7 @@ export function PageHero({
   bordered?: boolean;
 }) {
   return (
-    <section aria-labelledby="page-title" className={cn("bg-surf", bordered && "border-b border-line")}>
+    <section aria-labelledby="page-title" className={cn("hero-grid bg-surf", bordered && "border-b border-line")}>
       <div className="mx-auto flex max-w-[1200px] flex-col gap-7 px-5 pb-14 pt-10 lg:px-6 lg:pb-24 lg:pt-20">
         <Breadcrumb items={crumbs} label={crumbLabel} />
         <div className="flex flex-wrap items-end gap-12">

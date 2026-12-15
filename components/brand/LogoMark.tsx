@@ -2,7 +2,7 @@ import { cn } from "@/lib/cn";
 
 /**
  * Símbolo "K de código": barra + chevron "<".
- * Padrão: barra em --heading e chevron em --acct (azul no claro, #6AA8FF no escuro).
+ * Padrão: barra em --heading e chevron em --acct (verde-petróleo nos dois temas).
  * `onDark` fixa as cores para fundos escuros fixos (rodapé).
  */
 export function LogoMark({ size = 30, onDark = false, className }: { size?: number; onDark?: boolean; className?: string }) {

@@ -13,7 +13,7 @@ export function Card({
   return (
     <div
       className={cn(
-        "flex min-w-0 flex-col gap-[14px] rounded-[14px] border border-line bg-bg",
+        "flex min-w-0 flex-col gap-[14px] rounded-[14px] border border-line bg-bg transition-colors duration-200 hover:border-acct",
         size === "sm" ? "p-7" : "p-8",
         className,
       )}

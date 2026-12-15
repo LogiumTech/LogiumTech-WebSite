@@ -1,6 +1,6 @@
 # DESIGN.md — Logium Tech
 
-Estilo clean e corporativo, com sotaque técnico. Base: o logo "K de código" (barra + "<").
+Estilo clean e corporativo, com sotaque técnico. Base: o logo "Órbita" (um L com uma órbita aberta e um elétron).
 O site tem **tema claro e escuro**, e o visitante alterna entre eles pelo botão de sol/lua no cabeçalho.
 As referências de tom são Linear, Vercel e Stripe: só a sensação, nada copiado.
 
@@ -11,31 +11,33 @@ Nos componentes, use sempre o token e nunca o hex direto.
 
 | Token | Claro | Escuro | Papel |
 |---|---|---|---|
-| --bg | #FFFFFF | #08162B | Fundo da página, cards, formulário, mockup |
-| --surf | #F6F7F9 | #0D1E38 | Seções alternadas, hero das páginas internas, faixa do mockup |
-| --band | #0B2545 | #0F2A4F | Faixa de chamada final (CTA) |
-| --heading | #0B2545 | #F1F5F9 | Títulos, logo, texto forte, botão secundário |
-| --strong | #0B2545 | #CBD5E1 | Blocos sólidos dos esboços (wireframes) |
+| --bg | #FFFFFF | #071416 | Fundo da página, cards, formulário, mockup |
+| --surf | #F5F7F7 | #0B1E21 | Seções alternadas, hero das páginas internas, faixa do mockup |
+| --band | #0B1F22 | #0D2629 | Faixa de chamada final (CTA) |
+| --heading | #0B1F22 | #F1F5F9 | Títulos, logo, texto forte, botão secundário |
+| --strong | #0B1F22 | #CBD5E1 | Blocos sólidos dos esboços (wireframes) |
 | --ink | #0F172A | #E2E8F0 | Texto principal |
 | --ink2 | #334155 | #CBD5E1 | Labels de formulário e itens de menu |
-| --mut | #475569 | #A3B1C6 | Texto secundário (≥ 4.5:1 nos dois temas) |
-| --line | #E2E8F0 | #1E3354 | Bordas e divisórias |
-| --line2 | #CBD5E1 | #334A6E | Bordas de campos, botão secundário, botão de tema |
-| --tint | #E8F0FC | #12305A | Fundo dos ícones (quadrado de 44px) |
-| --ph | #E8EDF4 | #12305A | Placeholders de imagem |
-| --chip | #EEF2F7 | #12305A | Item ativo do menu lateral do mockup |
-| --acct | #1D5DB8 | #6AA8FF | Links, rótulos mono, números de etapa, ícones |
+| --mut | #475569 | #A3B4B6 | Texto secundário (≥ 4.5:1 nos dois temas) |
+| --line | #E2E8F0 | #16302F | Bordas, divisórias e pontos da grade do hero |
+| --line2 | #CBD5E1 | #24433F | Bordas de campos, botão secundário, botão de tema |
+| --tint | #E6F4F2 | #0F2F2E | Fundo dos ícones (quadrado de 44px) |
+| --ph | #EAF0EF | #0F2F2E | Placeholders de imagem |
+| --chip | #EAF0EF | #0F2F2E | Item ativo do menu lateral do mockup |
+| --acct | #0F766E | #2DD4BF | Links, rótulos mono, números de etapa, ícones, borda de card no hover |
 | --ok / --warn | #15803D / #B45309 | #86EFAC / #FCD34D | Status no mockup |
-| --shadow | rgba(11,37,69,.12) | rgba(0,0,0,.45) | Sombra dos prints e esboços |
-| primary (fixo) | #1E6FD9 | #1E6FD9 | Fundo do botão principal, sempre com texto branco. Hover #185DB8 |
-| primary-light (fixo) | #6AA8FF | #6AA8FF | Destaques sobre fundo escuro (faixa CTA, rodapé) |
-| rodapé (fixo) | #071A33 | #071A33 | Fundo do rodapé (texto #CBD5E1, títulos #94A3B8, divisória #1E3354) |
+| --shadow | rgba(11,31,34,.12) | rgba(0,0,0,.45) | Sombra dos prints e esboços |
+| --focus | #0F766E | #2DD4BF | Anel de foco |
+| primary | #0F766E | #0F766E | Fundo do botão principal, sempre com texto branco |
+| primary hover | #0B5F59 | #0E837A | Hover do botão principal (no escuro, o tom mais claro que mantém 4.5:1 com o branco) |
+| primary-light (fixo) | #2DD4BF | #2DD4BF | Destaques sobre fundo escuro (faixa CTA, rodapé, gráfico do mockup) |
+| rodapé (fixo) | #061416 | #061416 | Fundo do rodapé (texto #CBD5E1, títulos #94A3B8, divisória #16302F) |
 
 Regras:
-- No máximo uma cor de destaque (o azul primary).
-- Sem gradientes, sem glassmorphism e sem emoji.
+- O verde-petróleo é a **única** cor de destaque. Os neutros são grafite/ardósia, sem azul-marinho.
+- Sem gradientes chamativos, sem glassmorphism e sem emoji.
 - Texto sempre com contraste mínimo de 4.5:1 nos dois temas.
-- A faixa CTA (--band) usa texto branco (#FFFFFF), lead #CBD5E1 e botão secundário com borda #334A6E e texto branco.
+- A faixa CTA (--band) usa texto branco (#FFFFFF), lead #CBD5E1 e botão secundário com borda #24433F e texto branco.
 
 ## Tema
 - **Padrão:** segue o sistema do visitante (`prefers-color-scheme`).
@@ -57,7 +59,7 @@ Regras:
 | Lead | 19px | 17px | line-height 1.6, cor --mut, max-width 620–640px |
 | Corpo | 16–17px | 16–17px | line-height 1.6–1.65, cor --mut |
 | Pequeno | 14px | 14px | |
-| Rótulo mono | 13px | 13px | cor --acct |
+| Rótulo de seção | 13px | 13px | JetBrains Mono 500, maiúsculas, tracking 0.12em, cor --acct |
 | Número de etapa | 48px | 36px | Space Grotesk 700, cor --acct |
 
 ## Espaçamento e grid
@@ -79,13 +81,14 @@ Regras:
 - Sombra só no mockup e nos esboços: `0 24px 60px var(--shadow)` no mockup e `0 16px 40px var(--shadow)` nos esboços.
 
 ## Componentes
-- **Botão principal:** fundo primary e texto branco 16px/600, com 48px de altura, padding 0 24px e raio 10. Hover #185DB8.
+- **Botão principal:** fundo primary e texto branco 16px/600, com 48px de altura, padding 0 24px e raio 10. Hover: token primary hover.
 - **Botão secundário:** transparente, com borda 1px --line2, texto --heading e o mesmo tamanho. Hover: borda primary.
 - **Link com seta:** 15px/600 na cor --acct, com o ícone ArrowRight de 16px e altura mínima de 44px.
-- **Foco:** `outline: 3px solid #1E6FD9; outline-offset: 2px`. No escuro, a cor muda para #6AA8FF.
+- **Foco:** `outline: 3px solid var(--focus); outline-offset: 2px` (#0F766E no claro, #2DD4BF no escuro).
 - **Botão de tema:** 44×44, borda --line2 e raio 10, com o ícone Moon (claro) ou Sun (escuro) de 19px.
 - **Seletor de idioma:** pílula com borda --line2 e padding 3px. O idioma ativo tem fundo --heading e texto --bg; o inativo, texto --mut.
-- **Card:** fundo --bg, borda --line, raio 14 e padding 32px (28px nos cards menores), com 14–16px entre os itens.
+- **Card:** fundo --bg, borda 1px --line, raio 14 e padding 32px (28px nos cards menores), com 14–16px entre os itens. No hover, a borda vai para --acct (200ms).
+- **Grade do hero:** só no fundo dos heros, uma grade de pontos de 1.2px a cada 24px na cor --line, que some aos poucos para baixo e para as laterais.
 - **Tile de ícone:** 44×44, raio 10, fundo --tint e ícone de 22px em --acct (primary no claro).
 - **Checklist:** marcador de 24×24, raio 6, fundo --tint e ícone Check de 16px com traço 2.2.
 - **Etapas:** lista ordenada, cada item em grid 72px / 1fr, com borda superior --line. Número grande + H3 + texto.

@@ -53,6 +53,7 @@ export default async function HomePage({ params }: Props) {
   return (
     <>
       <section aria-labelledby="page-title">
+        <div className="hero-grid">
         <div className="mx-auto flex max-w-[1200px] flex-col gap-8 px-5 pb-14 pt-10 lg:px-6 lg:pb-24 lg:pt-20">
           <Eyebrow>{t("hero.eyebrow")}</Eyebrow>
           <h1
@@ -75,6 +76,7 @@ export default async function HomePage({ params }: Props) {
               <span className="text-sm text-mut">{t("hero.note")}</span>
             </div>
           </div>
+        </div>
         </div>
         <div className="border-y border-line bg-surf">
           <div className="mx-auto max-w-[1200px] px-6 py-14">
